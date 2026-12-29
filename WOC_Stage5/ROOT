@@ -1,0 +1,3 @@
+session WOC_Stage5 = WOC_Supplements +
+  theories
+    Stage5_Check

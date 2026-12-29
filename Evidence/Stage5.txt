@@ -1,0 +1,748 @@
+
+Theory "WOC_Stage5.Stage5_Check" (in WOC_Stage5):
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  all Stage 5 proof theories in scope (23)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  ZF in ancestry, no ZF.AC or ZFC
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Unexplained axiom names: []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  all 528 axiom-table additions over the ZF theory are registered constant definitions
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  proof skipping disabled
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  oracle recording enabled
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  no transitive oracles for 230 Stage 5 static fact entries
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  no residual hypotheses, flex-flex pairs or extra sort hypotheses for 59 propositions under 58 names
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  no transitive oracle for any listed proposition
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  full proof recording enabled
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  every nondefinition axiom for all selected Stage 5 results belongs to the base ZF theory
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Nondefinition axioms for all selected Stage 5 results  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  every nondefinition axiom for all Stage 5 static facts belongs to the base ZF theory
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Nondefinition axioms for all Stage 5 static facts  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Selected dependencies for internal_6_3  Lemma_4_1.Lemma_4_1, Relative_OD.ground.ROD_amenable, Relative_Codes.amenable.FN_RLeast, Relative_Branch.amenable.K_tail_code, Relative_Definitions.inner.ROrder_wo, Relative_Definitions.inner.RLeast_mem, Relative_Parameters.ground.ROD_pair_iff, Relative_SVC.ground.relative_OD_witness, Relative_Tails.ground.Proposition_4_2_in, Relative_Sequences.ground.relative_catalogue, Relative_Sequences.ground.relative_hits_list, Relative_SVC.ground.relative_common_parameter, Relative_Parameters.ground.Proposition_4_2_two, Relative_Sequences.ground.relative_first_order, Relative_Branch.amenable.K_recursive_tree_branch
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  internal_6_3 has required dependencies, missing []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  internal_6_3 avoids excluded dependencies, found []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Selected dependencies for Third_proof_with_isomorphism  Lemma_4_1.Lemma_4_1, Lemma_6_1.Lemma_6_1, Theorem_C.Theorem_C, Third_Proof.inside_6_3, Theorem_C.Theorem_C_HOD, WOC_Implies_DC.WOC_implies_DC, Theorem_C.coding.SVC_in_Adjoin, WOC_Lift.lift_unbounded_family, Proposition_6_2.Lemma_6_1_for_X, Proposition_6_2.Proposition_6_2, Relative_OD.ground.ROD_amenable, Relative_Codes.amenable.FN_RLeast, Relative_Branch.amenable.K_tail_code, Relative_Definitions.inner.ROrder_wo, Relative_Definitions.inner.RLeast_mem, Proposition_6_2.Proposition_6_2_choice, Relative_Parameters.ground.ROD_pair_iff, Relative_SVC.ground.relative_OD_witness, Relative_Tails.ground.Proposition_4_2_in, Relative_Sequences.ground.relative_catalogue, Relative_Sequences.ground.relative_hits_list, Relative_SVC.ground.relative_common_parameter, Relative_Parameters.ground.Proposition_4_2_two, Relative_Sequences.ground.relative_first_order, Relative_Branch.amenable.K_recursive_tree_branch
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_with_isomorphism has required dependencies, missing []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_with_isomorphism avoids excluded dependencies, found []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Selected dependencies for Third_proof_of_Theorem_A  Lemma_4_1.Lemma_4_1, Lemma_6_1.Lemma_6_1, Theorem_C.Theorem_C, Third_Proof.inside_6_3, Theorem_C.Theorem_C_HOD, WOC_Implies_DC.WOC_implies_DC, Theorem_C.coding.SVC_in_Adjoin, WOC_Lift.lift_unbounded_family, Proposition_6_2.Lemma_6_1_for_X, Proposition_6_2.Proposition_6_2, Relative_OD.ground.ROD_amenable, WOC_Lift.third_route_conditional, Relative_Codes.amenable.FN_RLeast, Relative_Branch.amenable.K_tail_code, Relative_Definitions.inner.ROrder_wo, Relative_Definitions.inner.RLeast_mem, Proposition_6_2.Proposition_6_2_choice, Relative_Parameters.ground.ROD_pair_iff, Relative_SVC.ground.relative_OD_witness, Relative_Tails.ground.Proposition_4_2_in, Relative_Sequences.ground.relative_catalogue, Relative_Sequences.ground.relative_hits_list, Relative_SVC.ground.relative_common_parameter, Relative_Parameters.ground.Proposition_4_2_two, Relative_Sequences.ground.relative_first_order, Relative_Branch.amenable.K_recursive_tree_branch
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_of_Theorem_A has required dependencies, missing []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_of_Theorem_A avoids excluded dependencies, found []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Selected dependencies for Theorem_C_common_ground  Theorem_D.generic_mono, Ground_DC.ground.ground_wf, Ground_SVC.ground.ground_SVC, Theorem_D.uniform.individual, Ground_Transfer.SVC_reduction, Theorem_C.coding.SVC_in_Adjoin, Uniform_System.uniform.Q_system, Ground_Omega.ground.omega1_bounded, Ground_SVC.ground.ground_HOD_choice, Ground_Bounds.ground.ground_gless_wf, Common_Ground.ground.ground_symmetric, Ground_Rank_Closure.inner.ground_key_N, Common_Ground.ground.ground_transfer_HOD, Ground_Ranks.inner.ground_rank_separation, Ground_Cover.ground_segment.ground_invariant, Ground_Transfer.ground_segment.ground_transfer, Ground_Cover.ground_segment.ground_ordered_cover, Ground_Agreement.ground_segment.ground_endpoint_injection, Ground_Agreement.ground_segment.ground_function_agreement
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_common_ground has required dependencies, missing []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_common_ground avoids excluded dependencies, found []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Selected dependencies for Theorem_C_for_every_ground_set  Common_Ground.ground.ground_large, Common_Ground.Theorem_C_common_ground
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_for_every_ground_set has required dependencies, missing []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_for_every_ground_set avoids excluded dependencies, found []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Selected dependencies for Theorem_C_countable_case  Tests.generic_filters_exist, Common_Ground.Theorem_C_common_ground
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_countable_case has required dependencies, missing []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_countable_case avoids excluded dependencies, found []
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  inside_6_3 has 4 explicit premises
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  internal_6_3 has 4 explicit premises
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_with_isomorphism has 1 explicit premise
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_in_HOD_X has 1 explicit premise
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Third_proof_of_Theorem_A has 1 explicit premise
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_common_ground has 4 explicit premises
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_for_every_ground_set has 3 explicit premises
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  Theorem_C_countable_case has 6 explicit premises
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  PASS  the internal theorem matches the outstanding premise syntactically
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Excluded dependencies for all routes  Theorem_A, Theorem_A_from_cover, First_proof_of_Theorem_A, unbounded_family_from_WOC, Proposition_6_3, Proposition_6_3_OD, Proposition_4_2, Corollary_4_3, covering_from_SVC, internal_row_hits, Phi_shrinks, some_stage_empty, main_theorem
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  internal_catalogue  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?N); SVC_in(?N, ?X); ?N(?Z); Ord(?d)⟧ ⟹ ∃e F. Ord(e) ∧ ?N(F) ∧ F ∈ surj(∑_∈e. ?X, internal_relations(?N, ?d, ?Z))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  internal_choice_graph  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?N); WOC_in(?N); Ord(?t); ?t ⊆ ?d; ?N(?A); ∀i∈?t. ¬ ?A ` i = 0 ∧ ?A ` i ⊆ ?Z⟧
+  ⟹ ∃r∈internal_relations(?N, ?d, ?Z). r ∈ (∏_∈?t. ?Z) ∧ (∀i∈?t. r ` i ∈ ?A ` i)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  internal_row_hits  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?N); WOC_in(?N); ?F ∈ surj(∑_∈?e. ?X, internal_relations(?N, ?d, ?Z)); Ord(?t); ?t ⊆ ?d; ?N(?A); ∀i∈?t. ¬ ?A ` i = 0 ∧ ?A ` i ⊆ ?Z⟧
+  ⟹ ∃u∈?X. ∃j∈?e. ?F ` ⟨j, u⟩ ∈ (∏_∈?t. ?Z) ∧ (∀i∈?t. ?F ` ⟨j, u⟩ ` i ∈ ?A ` i)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ROD_amenable  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ?V(?w)⟧ ⟹ amenable(?V, ROD(?V, ?w))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ROD_param  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ?V(?w)⟧ ⟹ ROD(?V, ?w, ?w)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ROD_Ord  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ?V(?w); Ord(?a)⟧ ⟹ ROD(?V, ?w, ?a)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  amenable.SEP_ROD  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦amenable(?N, ?K); FNK(?N, ?K, ?A); FNK(?N, ?K, ?B)⟧ ⟹ SEP(?K, λe. ROD(?N, ?A(e), ?B(e)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inner.ROD_level_index  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner(?N); ROD(?N, ?p, ?y)⟧ ⟹ RAt(?N, ?p, RLevel(?N, ?p, ?y), RIndex(?N, ?p, ?y), ?y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inner.ROrder_wo  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner(?N); ∀y∈?Y. ROD(?N, ?p, y)⟧ ⟹ well_ord(?Y, ROrder(?N, ?p, ?Y))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inner.RLeast_mem  (2)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner(?N); ?z ∈ ?Y; ROD(?N, ?p, ?z)⟧ ⟹ RLeast(?N, ?p, ?Y) ∈ ?Y
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner(?N); ?z ∈ ?Y; ROD(?N, ?p, ?z)⟧ ⟹ ROD(?N, ?p, RLeast(?N, ?p, ?Y))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  amenable.FN_ROrder  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦amenable(?N, ?K); FNK(?N, ?K, ?P); FNK(?N, ?K, ?Y)⟧ ⟹ FNK(?N, ?K, λe. ROrder(?N, ?P(e), ?Y(e)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  amenable.FN_RLeast  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦amenable(?N, ?K); FNK(?N, ?K, ?P); FNK(?N, ?K, ?Y)⟧ ⟹ FNK(?N, ?K, λe. RLeast(?N, ?P(e), ?Y(e)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ROD_trans  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ?V(?p); ROD(?V, ?p, ?x); ROD(?V, ?x, ?y)⟧ ⟹ ROD(?V, ?p, ?y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  amenable.K_baire  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦amenable(?N, ?K); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?N(g)⟧ ⟹ ?K(∏_∈ω. ω)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  amenable.K_tail_code  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦amenable(?N, ?K); ?K(?d)⟧ ⟹ ?K(tail_code(cantor_map, ?d, 0))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  amenable.K_recursive_tree_branch  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦amenable(?N, ?K); ?K(∏_∈ω. ω); ?K(?y); ?y ∈ (∏_∈ω. ω); recursive_tree(?y, ?T)⟧ ⟹ ?K(tree_branch(?T))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.Proposition_4_2_in  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?V(g); ?V(?p); ROD(?V, ?p, ?X); ?x ∈ ?X; ∀A∈RFamily(?V, ?p, ?X). ∃z∈A. ROD(?V, ⟨?p, ?x⟩, z)⟧
+  ⟹ unbounded_family(RReals(?V, ⟨?p, ?x⟩))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ROD_universe  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ROD(λu. True, ?p, ?y) ⟷ OD([?p], ?y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ROD2_universe  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ROD2(λu. True, ?p, ?x, ?y) ⟷ OD([?p, ?x], ?y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ROD_pair_iff  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ground(?V) ⟹ ROD(?V, ⟨?p, ?x⟩, ?y) ⟷ ROD2(?V, ?p, ?x, ?y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.RReals_two_parameters  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ground(?V) ⟹ RReals(?V, ⟨?p, ?x⟩) = {f ∈ ∏_∈ω. ω . ROD2(?V, ?p, ?x, f)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.Proposition_4_2_two  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?V(g); ?V(?p); ROD(?V, ?p, ?X); ?x ∈ ?X; ∀A∈RFamily(?V, ?p, ?X). ∃z∈A. ROD2(?V, ?p, ?x, z)⟧
+  ⟹ unbounded_family({f ∈ ∏_∈ω. ω . ROD2(?V, ?p, ?x, f)})
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.relative_catalogue  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); SVC_in(?V, ?X); ?V(?X); ?V(?B)⟧ ⟹ ∃e F. Ord(e) ∧ ?V(F) ∧ F ∈ surj(∑_∈e. ?X, {h ∈ svc_sequences(∑_∈?X. ?B) . ?V(h)})
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.relative_hits_list  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); WOC_in(?V); ?V(?A); ?V(?r); well_ord(?A, ?r); ⋀S. S ∈ ?A ⟹ ¬ S = 0; ⋀S. S ∈ ?A ⟹ S ⊆ ?Z⟧
+  ⟹ ∃h∈{h ∈ svc_sequences(?Z) . ?V(h)}. ∃i. Ord(i) ∧ h ∈ inj(i, ?Z) ∧ (∀S∈?A. ∃j∈i. h ` j ∈ S)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.relative_common_parameter  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?V(g); WOC_in(?V); ?V(?X); Ord(?e); ?V(?f); ?f ∈ surj(∑_∈?e. ?X, {h ∈ svc_sequences(∑_∈?X. ∏_∈ω. ω) . ?V(h)})⟧
+  ⟹ ∃x∈?X. ∀A∈RFamily(?V, ⟨?X, ?f⟩, ?X). ∃z∈A. ROD(?V, ⟨⟨?X, ?f⟩, x⟩, z)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.relative_OD_witness  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?V(g); ?V(?X); WOC_in(?V); SVC_in(?V, ?X)⟧
+  ⟹ ∃e f. Ord(e) ∧
+           ?V(f) ∧
+           f ∈ surj(∑_∈e. ?X, {h ∈ svc_sequences(∑_∈?X. ∏_∈ω. ω) . ?V(h)}) ∧
+           (∃x∈?X.
+               order_witness_in(?V, RReals(?V, ⟨⟨?X, f⟩, x⟩), ROrder(?V, ⟨⟨?X, f⟩, x⟩, RReals(?V, ⟨⟨?X, f⟩, x⟩))) ∧
+               baire_unbounded_in(?V, RReals(?V, ⟨⟨?X, f⟩, x⟩)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Proposition_6_3_in  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?N); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?N(g); ?N(?X); WOC_in(?N); SVC_in(?N, ?X)⟧ ⟹ ∃F R. order_witness_in(?N, F, R) ∧ baire_unbounded_in(?N, F)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  real_in_VV  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦csucc(ω) < succ(?γ); ?f ∈ (∏_∈ω. ω)⟧ ⟹ ?f ∈ VV(?γ)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  internal_6_3  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?N); ?N(VV(csucc(ω))); WOC_in(?N); SVC_in(?N, VV(csucc(ω)))⟧ ⟹ ∃F R. order_witness_in(?N, F, R) ∧ baire_unbounded_in(?N, F)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inside_6_3  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(Adjoin(HOD([]), VV(csucc(ω)))); Adjoin(HOD([]), VV(csucc(ω)), VV(csucc(ω))); WOC_in(Adjoin(HOD([]), VV(csucc(ω))));
+   SVC_in(Adjoin(HOD([]), VV(csucc(ω))), VV(csucc(ω)))⟧
+  ⟹ ∃F R. order_witness_in(Adjoin(HOD([]), VV(csucc(ω))), F, R) ∧ baire_unbounded_in(Adjoin(HOD([]), VV(csucc(ω))), F)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Third_proof_with_isomorphism  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  WOC ⟹
+  ∃F R. order_witness_in(Adjoin(HOD([]), VV(csucc(ω))), F, R) ∧
+        baire_unbounded_in(Adjoin(HOD([]), VV(csucc(ω))), F) ∧ well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Third_proof_in_HOD_X  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  WOC ⟹ ∃F R. Adjoin(HOD([]), VV(csucc(ω)), F) ∧ Adjoin(HOD([]), VV(csucc(ω)), R) ∧ well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Third_proof_of_Theorem_A  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  WOC ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  omega1_universe  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  omega1_in(λx. True) = csucc(ω)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.omega1_inj_iff  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); Ord(?a)⟧ ⟹ ?a ∈ omega1_in(?V) ⟷ (∃g. ?V(g) ∧ g ∈ inj(?a, ω))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.omega1_Limit  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ground(?V) ⟹ Limit(omega1_in(?V))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.omega1_bounded  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); WOC_in(?V); ?V(?f); ?f ∈ (∏_∈ω. omega1_in(?V))⟧ ⟹ ∃k∈omega1_in(?V). ∀n∈ω. ?f ` n < succ(k)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_wf_iff  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ?V(?r)⟧ ⟹ wf(?r) ⟷ (∀Z. ?V(Z) ⟶ Z ⊆ field(?r) ⟶ (∀u∈Z. ∃v∈Z. ⟨v, u⟩ ∈ ?r) ⟶ Z = 0)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_wf  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); WOC_in(?V); ?V(?r); ⋀h. ⟦?V(h); h ∈ (∏_∈ω. field(?r)); ∀n∈ω. ⟨h ` succ(n), h ` n⟩ ∈ ?r⟧ ⟹ False⟧ ⟹ wf(?r)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_gless_wf  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); WOC_in(?V); ⋀r. ⟦?V(r); ⋀h. ⟦?V(h); h ∈ (∏_∈ω. field(r)); ∀n∈ω. ⟨h ` succ(n), h ` n⟩ ∈ r⟧ ⟹ False⟧ ⟹ wf(r); ?V(?U); ?V(?A);
+   unbounded_in(omega1_in(?V), ?A)⟧
+  ⟹ wf(gless(?U, omega1_in(?V), ?A))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inner.ground_rank_separation  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner(?N); Limit(?k); Ord(?t); 0 ∈ ?t; ?U = {f ∈ ∏_∈?k. ?t . ?N(f)}; ?P = {A ∈ Pow(?k) . ?N(A)};
+   ⋀A. ⟦A ∈ ?P; unbounded_in(?k, A)⟧ ⟹ wf(gless(?U, ?k, A)); ?f ∈ ?U; ?g ∈ ?U; grank(?U, ?k, ?k, ?f) = grank(?U, ?k, ?k, ?g);
+   gsets(?P, ?U, ?k, ?f) = gsets(?P, ?U, ?k, ?g)⟧
+  ⟹ unbounded_in(?k, {i ∈ ?k . ?f ` i = ?g ` i})
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inner.ground_key_N  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner(?N); ?N(?P); ?N(?U); ?N(?k); ?N(?T); ?N(?h); ?k ∈ ?P; unbounded_in(?k, ?k); ⋀A. ⟦A ∈ ?P; unbounded_in(?k, A)⟧ ⟹ wf(gless(?U, ?k, A))⟧
+  ⟹ ?N(λz∈?T. ⟨grank(?U, ?k, ?k, ?h ` z), gsets(?P, ?U, ?k, ?h ` z)⟩)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_endpoint_injection  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); inner_model(?N); ?N(Seg(?V, succ(?g ++ ?k))); ?q ∈ Seg(?V, succ(?g ++ ?k));
+   ⋀i. i ∈ ?k ⟹ well_ord(fst(?q ` i), snd(?q ` i))⟧
+  ⟹ ∃e. ?N(e) ∧ e ∈ inj(⋃i∈?k. succ(ordertype(fst(?q ` i), snd(?q ` i))), Vfrom(0, ?g ++ ?k))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_function_agreement  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); inner_model(?N); ⋀x. ?N(x) ⟹ ?V(x); ?N(Seg(?V, succ(?g ++ ?k))); ?q ∈ Seg(?V, succ(?g ++ ?k));
+   ⋀i. i ∈ ?k ⟹ well_ord(fst(?q ` i), snd(?q ` i))⟧
+  ⟹ {f ∈ ∏_∈?k. ⋃i∈?k. succ(ordertype(fst(?q ` i), snd(?q ` i))) . ?N(f)} = {f ∈ ∏_∈?k. ⋃i∈?k. succ(ordertype(fst(?q ` i), snd(?q ` i))) . ?V(f)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_projection_map  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); inner_model(?N); ⋀x. ?N(x) ⟹ ?V(x); ?N(Seg(?V, succ(?g ++ ?k))); Ord(?a); ?V(?c);
+   ⋀j. j ∈ ?a ⟹ ?c ` j ∈ Seg(?V, succ(?g ++ ?k))⟧
+  ⟹ ∃T h t.
+        ?N(T) ∧
+        T ⊆ Seg(?V, succ(?g ++ ?k)) ∧
+        ?N(h) ∧
+        Ord(t) ∧
+        0 ∈ t ∧
+        {f ∈ ∏_∈?k. t . ?N(f)} = {f ∈ ∏_∈?k. t . ?V(f)} ∧
+        (∀j∈?a. ?c ` j ∈ T) ∧ (∀z∈T. h ` z ∈ (∏_∈?k. t) ∧ ?N(h ` z)) ∧ (∀x∈T. ∀y∈T. unbounded_in(?k, {i ∈ ?k . h ` x ` i = h ` y ` i}) ⟶ x = y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_subsets  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); inner_model(?N); ⋀x. ?N(x) ⟹ ?V(x); ?N(Seg(?V, succ(?g ++ ?k)))⟧ ⟹ {A ∈ Pow(?k) . ?N(A)} = {A ∈ Pow(?k) . ?V(A)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_invariant  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); inner_model(?N); ⋀x. ?N(x) ⟹ ?V(x); ?N(Seg(?V, succ(?g ++ ?k)));
+   ⋀U A. ⟦?V(U); ?V(A); unbounded_in(?k, A)⟧ ⟹ wf(gless(U, ?k, A)); Ord(?a); ?V(?c); ⋀j. j ∈ ?a ⟹ ?c ` j ∈ Seg(?V, succ(?g ++ ?k))⟧
+  ⟹ ∃T b J. ?N(T) ∧ T ⊆ Seg(?V, succ(?g ++ ?k)) ∧ Ord(b) ∧ ?N(J) ∧ J ∈ inj(T, ∑_∈b. Pow(Pow(?k))) ∧ (∀j∈?a. ?c ` j ∈ T)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_ordered_cover  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); inner_model(?N); ⋀x. ?N(x) ⟹ ?V(x); ?N(Seg(?V, succ(?g ++ ?k)));
+   ⋀U A. ⟦?V(U); ?V(A); unbounded_in(?k, A)⟧ ⟹ wf(gless(U, ?k, A)); Ord(?a); ?V(?c); ⋀j. j ∈ ?a ⟹ ?c ` j ∈ Seg(?V, succ(?g ++ ?k))⟧
+  ⟹ ∃C r. ?N(C) ∧ C ⊆ Seg(?V, succ(?g ++ ?k)) ∧ ?N(r) ∧ well_ord(C, r) ∧ (∀j∈?a. ?c ` j ∈ C)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  SVC_reduction  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?N); ?N(?X); SVC_in(?N, ?X); ⋀a A. ⟦Ord(a); ?N(A); ∀i∈a. ¬ A ` i = 0 ∧ A ` i ⊆ ?X⟧ ⟹ ∃h. ?N(h) ∧ (∀i∈a. h ` i ∈ A ` i)⟧ ⟹ WOC_in(?N)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground_segment.ground_transfer  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground_segment(?V, ?k, ?g); WOC_in(?V); inner_model(?N); ⋀x. ?N(x) ⟹ ?V(x); ?N(Seg(?V, succ(?g ++ ?k)));
+   ⋀U A. ⟦?V(U); ?V(A); unbounded_in(?k, A)⟧ ⟹ wf(gless(U, ?k, A)); SVC_in(?N, Seg(?V, succ(?g ++ ?k)))⟧
+  ⟹ WOC_in(?N)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_HOD_choice  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ground(?V) ⟹ AC_in(HOD_in(?V))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_SVC  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); Limit(?d)⟧ ⟹ SVC_in(Adjoin(HOD_in(?V), Seg(?V, succ(?d))), Seg(?V, succ(?d)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_large  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); ?V(?a)⟧ ⟹ ∃g. omega1_in(?V) < succ(g) ∧ ?a ∈ Seg(?V, succ(g ++ omega1_in(?V)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_transfer_HOD  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); WOC_in(?V); omega1_in(?V) < succ(?g); ?a ∈ Seg(?V, succ(?g ++ omega1_in(?V)))⟧
+  ⟹ inner_model(Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+     (∀z. Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), z) ⟶ ?V(z)) ∧
+     Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), Seg(?V, succ(?g ++ omega1_in(?V)))) ∧
+     Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), ?a) ∧
+     (∀f∈∏_∈ω. ω. Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), f) ⟷ ?V(f)) ∧
+     WOC_in(Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+     SVC_in(Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V)))), Seg(?V, succ(?g ++ omega1_in(?V))))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ground.ground_symmetric  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦ground(?V); Ord(?d); 0 < ?d⟧
+  ⟹ ?V(Fn(Seg(?V, ?d))) ∧
+     ?V(Fn_order(Seg(?V, ?d))) ∧
+     forcing_notion(Fn(Seg(?V, ?d)), Fn_order(Seg(?V, ?d)), 0) ∧
+     (∃P leq top Gr Fl.
+         symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+         (∀K. generic_over(?V, Fn(Seg(?V, ?d)), Fn_order(Seg(?V, ?d)), K) ⟶
+              (∃I. Extension(?V, Fn(Seg(?V, ?d)), K, I) ∧
+                   generic_over(HOD_in(?V), P, leq, I) ∧
+                   (∀z. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, z) ⟷ Adjoin(HOD_in(?V), Seg(?V, ?d), z)))))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Theorem_C_common_ground  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?V); WOC_in(?V); omega1_in(?V) < succ(?g); ?a ∈ Seg(?V, succ(?g ++ omega1_in(?V)))⟧
+  ⟹ (inner_model(Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+      (∀z. Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), z) ⟶ ?V(z)) ∧
+      Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), Seg(?V, succ(?g ++ omega1_in(?V)))) ∧
+      Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), ?a) ∧
+      (∀f∈∏_∈ω. ω. Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), f) ⟷ ?V(f)) ∧
+      WOC_in(Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+      SVC_in(Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V)))), Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+     ?V(Fn(Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+     ?V(Fn_order(Seg(?V, succ(?g ++ omega1_in(?V))))) ∧
+     forcing_notion(Fn(Seg(?V, succ(?g ++ omega1_in(?V)))), Fn_order(Seg(?V, succ(?g ++ omega1_in(?V)))), 0) ∧
+     (∃P leq top Gr Fl.
+         symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+         (∀K. generic_over(?V, Fn(Seg(?V, succ(?g ++ omega1_in(?V)))), Fn_order(Seg(?V, succ(?g ++ omega1_in(?V)))), K) ⟶
+              (∃I. Extension(?V, Fn(Seg(?V, succ(?g ++ omega1_in(?V)))), K, I) ∧
+                   generic_over(HOD_in(?V), P, leq, I) ∧
+                   (∀z. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, z) ⟷ Adjoin(HOD_in(?V), Seg(?V, succ(?g ++ omega1_in(?V))), z)))))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Theorem_C_for_every_ground_set  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?V); WOC_in(?V); ?V(?a)⟧
+  ⟹ ∃g. omega1_in(?V) < succ(g) ∧
+         ?a ∈ Seg(?V, succ(g ++ omega1_in(?V))) ∧
+         (inner_model(Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+          (∀z. Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), z) ⟶ ?V(z)) ∧
+          Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), Seg(?V, succ(g ++ omega1_in(?V)))) ∧
+          Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), ?a) ∧
+          (∀f∈∏_∈ω. ω. Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), f) ⟷ ?V(f)) ∧
+          WOC_in(Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+          SVC_in(Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V)))), Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+         ?V(Fn(Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+         ?V(Fn_order(Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+         forcing_notion(Fn(Seg(?V, succ(g ++ omega1_in(?V)))), Fn_order(Seg(?V, succ(g ++ omega1_in(?V)))), 0) ∧
+         (∃P leq top Gr Fl.
+             symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+             (∀K. generic_over(?V, Fn(Seg(?V, succ(g ++ omega1_in(?V)))), Fn_order(Seg(?V, succ(g ++ omega1_in(?V)))), K) ⟶
+                  (∃I. Extension(?V, Fn(Seg(?V, succ(g ++ omega1_in(?V)))), K, I) ∧
+                       generic_over(HOD_in(?V), P, leq, I) ∧
+                       (∀z. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, z) ⟷ Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), z)))))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Theorem_C_countable_case  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ⟦inner_model(?V); WOC_in(?V); omega1_in(?V) < succ(?g); ?a ∈ Seg(?V, succ(?g ++ omega1_in(?V))); ?X = Seg(?V, succ(?g ++ omega1_in(?V)));
+   ?h ∈ inj({D ∈ Pow(Fn(?X)) . ?V(D)}, ω)⟧
+  ⟹ (inner_model(Adjoin(HOD_in(?V), ?X)) ∧
+      (∀z. Adjoin(HOD_in(?V), ?X, z) ⟶ ?V(z)) ∧
+      Adjoin(HOD_in(?V), ?X, ?X) ∧
+      Adjoin(HOD_in(?V), ?X, ?a) ∧
+      (∀f∈∏_∈ω. ω. Adjoin(HOD_in(?V), ?X, f) ⟷ ?V(f)) ∧ WOC_in(Adjoin(HOD_in(?V), ?X)) ∧ SVC_in(Adjoin(HOD_in(?V), ?X), ?X)) ∧
+     (∃P leq top Gr Fl K I.
+         symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+         generic_over(?V, Fn(?X), Fn_order(?X), K) ∧
+         Extension(?V, Fn(?X), K, I) ∧
+         generic_over(HOD_in(?V), P, leq, I) ∧ (∀z. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, z) ⟷ Adjoin(HOD_in(?V), ?X, z)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Definitions used to interpret the statements
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  inner_model_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  inner_model(?N) ≡ transitive_class(?N) ∧ almost_universal(?N) ∧ Goedel_closed(?N)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  WOC_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  WOC ≡ ∀η A. Ord(η) ∧ function(A) ∧ domain(A) = η ∧ (∀ξ∈η. ¬ A ` ξ = 0) ⟶ (∃g. g ∈ (∏ξ∈η. A ` ξ))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  WOC_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  WOC_in(?N) ≡ ∀η A. Ord(η) ∧ ?N(A) ∧ (∀ξ∈η. ¬ A ` ξ = 0) ⟶ (∃g. ?N(g) ∧ (∀ξ∈η. g ` ξ ∈ A ` ξ))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  SVC_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  SVC_in(?N, ?T) ≡ ∀a. ?N(a) ∧ ¬ a = 0 ⟶ (∃η f. Ord(η) ∧ ?N(f) ∧ f ∈ surj(∑_∈η. ?T, a))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  VV_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  VV(?γ) ≡ Vfrom(0, succ(?γ ++ csucc(ω)))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Seg_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  Seg(?M, ?α) ≡ {x ∈ Vfrom(0, ?α) . ?M(x)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Adjoin_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  Adjoin(?M, ?X, ?x) ≡ ∃α. Ord(α) ∧ L_from(Seg(?M, α) ∪ {?X}, ?x)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  OD_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  OD_in(?V, ?y) ≡ ∃θ. Ord(θ) ∧ (∃p∈formula. ∃e∈list(θ). ?y ∈ Seg(?V, θ) ∧ (∀z∈Seg(?V, θ). satisfies(Seg(?V, θ), p) ` Cons(z, e) = succ(0) ⟷ z = ?y))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  HOD_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  HOD_in(?V, ?x) ≡ ∀y∈eclose({?x}). OD_in(?V, y)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ROD_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ROD(?V, ?w, ?y) ≡
+  ∃θ. Ord(θ) ∧
+      (∃p∈formula.
+          ∃e∈list(θ). ?w ∈ Seg(?V, θ) ∧ ?y ∈ Seg(?V, θ) ∧ (∀z∈Seg(?V, θ). satisfies(Seg(?V, θ), p) ` Cons(z, Cons(?w, e)) = succ(0) ⟷ z = ?y))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ROD2_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ROD2(?V, ?p, ?x, ?y) ≡
+  ∃t. Ord(t) ∧
+      (∃f∈formula.
+          ∃e∈list(t).
+             ?p ∈ Seg(?V, t) ∧
+             ?x ∈ Seg(?V, t) ∧ ?y ∈ Seg(?V, t) ∧ (∀z∈Seg(?V, t). satisfies(Seg(?V, t), f) ` Cons(z, Cons(?p, Cons(?x, e))) = succ(0) ⟷ z = ?y))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  RFamily_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  RFamily(?V, ?p, ?X) ≡ {A ∈ {A ∈ Pow(∑_∈?X. ∏_∈ω. ω) . ?V(A)} . ¬ A = 0 ∧ ROD(?V, ?p, A)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  RReals_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  RReals(?V, ?q) ≡ {f ∈ ∏_∈ω. ω . ROD(?V, ?q, f)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  ROrder_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  ROrder(?N, ?p, ?Y) ≡
+  rvimage
+   (?Y, λy∈?Y. ⟨RLevel(?N, ?p, y), RIndex(?N, ?p, y)⟩,
+    rmult(RBound(?N, ?p, ?Y), Memrel(RBound(?N, ?p, ?Y)), RBound(?N, ?p, ?Y), Memrel(RBound(?N, ?p, ?Y))))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  RLeast_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  RLeast(?N, ?p, ?Y) ≡ least_in({z ∈ ?Y . ROD(?N, ?p, z)}, ROrder(?N, ?p, {z ∈ ?Y . ROD(?N, ?p, z)}))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  order_witness_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  order_witness_in(?N, ?F, ?R) ≡ ?N(?F) ∧ ?N(?R) ∧ (∃a h. ?N(a) ∧ Ord(a) ∧ ?N(h) ∧ h ∈ ⟨?F, ?R⟩ ≅ ⟨a, Memrel(a)⟩)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  baire_unbounded_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  baire_unbounded_in(?N, ?F) ≡ ?N(?F) ∧ (∀f∈?F. ?N(f) ∧ f ∈ (∏_∈ω. ω)) ∧ ¬ (∃g∈∏_∈ω. ω. ?N(g) ∧ (∀f∈?F. f ≤⇧* g))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  unbounded_family_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  unbounded_family(?F) ≡ ?F ⊆ (∏_∈ω. ω) ∧ ¬ (∃g∈∏_∈ω. ω. ∀f∈?F. f ≤⇧* g)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  omega1_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  omega1_in(?V) ≡ μ a. ¬ (∃g. ?V(g) ∧ g ∈ inj(a, ω))
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Fn_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  Fn(?X) ≡ {p ∈ Fin(∑_∈ω. ?X) . function(p)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Fn_order_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  Fn_order(?X) ≡ {d ∈ ∑_∈Fn(?X). Fn(?X) . snd(d) ⊆ fst(d)}
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  symmetric_system_in_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  symmetric_system_in(?M, ?P, ?leq, ?top, ?Gr, ?Fl) ≡
+  ?M(?P) ∧
+  ?M(?leq) ∧
+  ?M(?Gr) ∧ ?M(?Fl) ∧ forcing_notion(?P, ?leq, ?top) ∧ automorphism_group(?P, ?leq, ?top, ?Gr) ∧ normal_filter_in(?M, ?P, ?leq, ?top, ?Gr, ?Fl)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  generic_over_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  generic_over(?M, ?P, ?leq, ?G) ≡ filter_on(?P, ?leq, ?G) ∧ (∀D. ?M(D) ∧ dense_in(?P, ?leq, D) ⟶ ¬ D ∩ ?G = 0)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Extension_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  Extension(?M, ?P, ?G, ?x) ≡ ∃τ. ?M(τ) ∧ P_name(?P, τ) ∧ ?x = val(?G, τ)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+STAGE5-CHECK  Symmetric_extension_def  (1)
+
+Output (line 8 of "WOC_Stage5/Stage5_Check.thy"):
+  Symmetric_extension(?M, ?P, ?Gr, ?Fl, ?G, ?x) ≡ ∃τ. ?M(τ) ∧ HS_name(?P, ?Gr, ?Fl, τ) ∧ ?x = val(?G, τ)

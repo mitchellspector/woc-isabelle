@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isabelle/ZF · Guide to the 19 results</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#172f39;background:#fbfbf7;font:17px/1.52 Georgia,serif}
+main{margin:auto;max-width:1100px;padding:3.2em 5% 5em}
+a{color:#006663;text-underline-offset:3px}
+h1,h2,h3,p{margin:0 0 .6em}h1{font-size:clamp(29px,4vw,42px);font-weight:500;line-height:1.15;letter-spacing:-.02em;max-width:34ch}
+h2{font:600 1.35em/1.3 Arial,sans-serif;margin-top:1.8em}
+h3{font-size:1.22em;line-height:1.27;font-weight:500}
+.k,nav,.src,summary{font:14px/1.5 Arial,sans-serif}
+.k{color:#18615f;font-weight:700;letter-spacing:.065em;text-transform:uppercase;margin-bottom:1.1em}
+p{max-width:82ch}header{border-top:4px solid #185c60;padding-top:1.3em}
+nav{padding:1em 0;display:flex;flex-wrap:wrap;gap:6px}
+nav a{border:1px solid #a4c3bf;border-radius:4px;text-decoration:none;padding:.25em .6em;background:white;color:#005653;cursor:pointer}
+nav a:hover{background:#dbefea}aside{background:#e7f2ef;border-left:3px solid #006663;padding:1em 1.25em;margin:.45em 0 1em}
+aside p:last-child{margin:0}
+article{border-top:1px solid #b6c6c5;padding:1.25em 0 1em}
+article:target h3{color:#006663}
+.src{margin:1em 0;color:#475f67}.src a{margin-right:.7em;display:inline-block;overflow-wrap:anywhere}
+summary{cursor:pointer;color:#005653;overflow-wrap:anywhere;padding:.4em .65em;background:#ecf2f1;font-weight:600}
+details{margin:.3em 0}pre{padding:.9em;margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 ui-monospace,'DejaVu Sans Mono',monospace;background:#fff;border:1px solid #d6e1df}
+.top{float:right;font:14px Arial;margin:0 0 .3em 1em}strong{color:#133f45}
+@media(max-width:580px){main{padding:1em 4% 3em}pre{font-size:12px}aside{padding:.8em}.k{font-size:12px}}
+@media print{nav,.top{display:none}body{font-size:11pt}main{padding:0}pre{font-size:9pt}h3,summary{break-after:avoid}}
+</style></head><body><main id="top">
+<header><div class="k">Isabelle/ZF &nbsp; / &nbsp; Isabelle2026 &nbsp; / &nbsp; Stage 5r1</div>
+<h1>The Incompatibility of Infinite-Exponent Partition Relations with Well-Ordered Choice</h1><p>Mitchell Spector &nbsp; · &nbsp; <a href="https://hexagonmath.org/2612.06433v3">Hexagon 2612.06433v3</a></p></header>
+<p>This guide matches the four lettered theorems and 15 section-numbered results to the formal statements. Expand an entry to read the output of the Isabelle proof audits. The comparisons in prose are editorial judgments.</p>
+<nav aria-label="Results"><a href="#rA">A</a><a href="#rB">B</a><a href="#rC">C</a><a href="#rD">D</a><a href="#r3-1">3.1</a><a href="#r3-2">3.2</a><a href="#r4-1">4.1</a><a href="#r4-2">4.2</a><a href="#r4-3">4.3</a><a href="#r5-1">5.1</a><a href="#r5-2">5.2</a><a href="#r5-3">5.3</a><a href="#r5-4">5.4</a><a href="#r5-5">5.5</a><a href="#r5-6">5.6</a><a href="#r6-1">6.1</a><a href="#r6-2">6.2</a><a href="#r6-3">6.3</a><a href="#r7-1">7.1</a><a href="#scope">Scope</a></nav>
+<aside><p><strong>What is checked?</strong> All three routes to Theorem A conclude from WOC alone over ZF. Theorem B includes the full coloring result. For C and D, the conclusions about extensions quantify over the indicated generic filters in an ambient universe.</p>
+<p><strong>Which proofs?</strong> Some arguments differ from v3. The coverage count excludes unnumbered observations, cited results and the separate direct proof in the appendix.</p></aside>
+<p class="src">The symbol ⟹ separates hypotheses from conclusions. A leading ? marks an Isabelle schematic variable. The text export marks superscripts and subscripts with ⇧ and ⇩. See <a href="WOC_Stage4/WOC_Isabelle/Statements.thy">Statements.thy</a> for definitions and notation.</p>
+
+<h2>Theorems A–D</h2>
+<article id="rA"><a class="top" href="#top">Index ↑</a><h3><strong>Theorem A</strong> &nbsp; An unbounded family</h3><p>WOC alone suffices in ZF. The first three entries below follow the first, second and third routes respectively. Routes one and three use the alternative proof of Lemma 4.1. The third proves the needed instance of Proposition 6.3 inside the model obtained by adjoining X to HOD and lifts the family and its well-order to V.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Section_4.thy">Section_4.thy</a><a href="WOC_Stage4/WOC_Isabelle/WOC_Main_Theorem.thy">WOC_Main_Theorem.thy</a><a href="WOC_Stage5/Third_Proof.thy">Third_Proof.thy</a></div>
+<details><summary>Statement_first_proof</summary>
+<pre>WOC ⟹ ∃q∈VV(ω⇩1). unbounded_family({f ∈ ω → ω . OD([q], f)}) ∧ (∃R. well_ord({f ∈ ω → ω . OD([q], f)}, R))</pre>
+</details>
+<details open><summary>Statement_Theorem_A</summary>
+<pre>WOC ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)</pre>
+</details>
+<details><summary>Third_proof_of_Theorem_A</summary>
+<pre>WOC ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)</pre>
+</details>
+<details><summary>Third_proof_with_isomorphism</summary>
+<pre>WOC ⟹
+∃F R. order_witness_in(Adjoin(HOD([]), VV(csucc(ω))), F, R) ∧
+      baire_unbounded_in(Adjoin(HOD([]), VV(csucc(ω))), F) ∧ well_ord(F, R) ∧ unbounded_family(F)</pre>
+</details>
+</article>
+<article id="rB"><a class="top" href="#top">Index ↑</a><h3><strong>Theorem B</strong> &nbsp; The negative partition relations</h3><p>The two negative relations hold for all infinite ordinals α ≤ β ≤ λ. A single coloring realizes each finite word infinitely often on every forward orbit and depends only on the first ω members. The last entry spells out the main case without the partition notation.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Theorem_B.thy">Theorem_B.thy</a><a href="WOC_Stage4/WOC_Supplements/WOC_Check.thy">WOC_Check.thy</a></div>
+<details><summary>Statement_Theorem_B</summary>
+<pre>⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ¬ ?Λ → (?β)⇧?α</pre>
+<pre>⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ¬ ?Λ → [?β]⇧?α⇘ω⇙</pre>
+</details>
+<details><summary>Statement_Theorem_B_coloring</summary>
+<pre>⟦WOC; Ord(?Λ)⟧
+⟹ ∃c∈infinite_subsets(?Λ) → ω.
+      (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+      (∀a∈infinite_subsets(?Λ). ∀b∈infinite_subsets(?Λ). first_members(a) = first_members(b) ⟶ c ` a = c ` b)</pre>
+</details>
+<details><summary>abstract_uniformity</summary>
+<pre>⟦WOC; Ord(?Λ)⟧
+⟹ ∃c∈infinite_subsets(?Λ) → ω.
+      (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+      (∀a∈infinite_subsets(?Λ). ∀b∈infinite_subsets(?Λ). first_members(a) = first_members(b) ⟶ c ` a = c ` b) ∧
+      (∀α H. ω ≤ α ∧ H ⊆ ?Λ ∧ α ≤ order_type(H) ⟶ (∀m∈ω. ∃x∈[H]⇧α. c ` x = m))</pre>
+</details>
+<details open><summary>headline_expanded</summary>
+<pre>∀η A. Ord(η) ∧ function(A) ∧ domain(A) = η ∧ (∀i∈η. A ` i ≠ 0) ⟶ (∃g. g ∈ (∏i∈η. A ` i)) ⟹
+∃c∈{x ∈ Pow(ω) . ¬ Finite(x)} → 2. ∀H∈{x ∈ Pow(ω) . ¬ Finite(x)}. ∀i∈2. ∃a∈{x ∈ Pow(H) . ¬ Finite(x)}. c ` a = i</pre>
+</details>
+</article>
+<article id="rC"><a class="top" href="#top">Index ↑</a><h3><strong>Theorem C</strong> &nbsp; Transfer and a symmetric presentation</h3><p>The transfer holds for an arbitrary inner model M with choice. The joint result uses one ground V for a, ω₁, X, HOD, its extension by X and the reals. The system is fixed before the generic K is given. The final entry separately proves existence under the countability assumption stated below.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Theorem_C.thy">Theorem_C.thy</a><a href="WOC_Stage5/Ground_Transfer.thy">Ground_Transfer.thy</a><a href="WOC_Stage5/Common_Ground.thy">Common_Ground.thy</a></div>
+<details><summary>Statement_Theorem_C</summary>
+<pre>⟦WOC; inner_model(?M); AC_in(?M); ω⇩1 ≤ ?γ⟧ ⟹ WOC_in(Adjoin(?M, VV(?γ)))</pre>
+<pre>⟦WOC; inner_model(?M); AC_in(?M); ω⇩1 ≤ ?γ⟧ ⟹ SVC_in(Adjoin(?M, VV(?γ)), VV(?γ))</pre>
+</details>
+<details><summary>Statement_Theorem_C_for_HOD</summary>
+<pre>WOC ⟹ ∃γ. ω⇩1 ≤ γ ∧ ?a ∈ VV(γ)</pre>
+<pre>⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ)⟧
+⟹ Adjoin(HOD([]), VV(?γ), ?a) ∧ (∀f∈ω → ω. Adjoin(HOD([]), VV(?γ), f)) ∧ WOC_in(Adjoin(HOD([]), VV(?γ))) ∧ SVC_in(Adjoin(HOD([]), VV(?γ)), VV(?γ))</pre>
+</details>
+<details><summary>Theorem_C_for_every_ground_set</summary>
+<pre>⟦inner_model(?V); WOC_in(?V); ?V(?a)⟧
+⟹ ∃g. omega1_in(?V) &lt; succ(g) ∧
+       ?a ∈ Seg(?V, succ(g ++ omega1_in(?V))) ∧
+       (inner_model(Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+        (∀z. Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), z) ⟶ ?V(z)) ∧
+        Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), Seg(?V, succ(g ++ omega1_in(?V)))) ∧
+        Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), ?a) ∧
+        (∀f∈∏_∈ω. ω. Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), f) ⟷ ?V(f)) ∧
+        WOC_in(Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+        SVC_in(Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V)))), Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+       ?V(Fn(Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+       ?V(Fn_order(Seg(?V, succ(g ++ omega1_in(?V))))) ∧
+       forcing_notion(Fn(Seg(?V, succ(g ++ omega1_in(?V)))), Fn_order(Seg(?V, succ(g ++ omega1_in(?V)))), 0) ∧
+       (∃P leq top Gr Fl.
+           symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+           (∀K. generic_over(?V, Fn(Seg(?V, succ(g ++ omega1_in(?V)))), Fn_order(Seg(?V, succ(g ++ omega1_in(?V)))), K) ⟶
+                (∃I. Extension(?V, Fn(Seg(?V, succ(g ++ omega1_in(?V)))), K, I) ∧
+                     generic_over(HOD_in(?V), P, leq, I) ∧
+                     (∀z. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, z) ⟷ Adjoin(HOD_in(?V), Seg(?V, succ(g ++ omega1_in(?V))), z)))))</pre>
+</details>
+<details><summary>Theorem_C_countable_case</summary>
+<pre>⟦inner_model(?V); WOC_in(?V); omega1_in(?V) &lt; succ(?g); ?a ∈ Seg(?V, succ(?g ++ omega1_in(?V))); ?X = Seg(?V, succ(?g ++ omega1_in(?V)));
+ ?h ∈ inj({D ∈ Pow(Fn(?X)) . ?V(D)}, ω)⟧
+⟹ (inner_model(Adjoin(HOD_in(?V), ?X)) ∧
+    (∀z. Adjoin(HOD_in(?V), ?X, z) ⟶ ?V(z)) ∧
+    Adjoin(HOD_in(?V), ?X, ?X) ∧
+    Adjoin(HOD_in(?V), ?X, ?a) ∧
+    (∀f∈∏_∈ω. ω. Adjoin(HOD_in(?V), ?X, f) ⟷ ?V(f)) ∧ WOC_in(Adjoin(HOD_in(?V), ?X)) ∧ SVC_in(Adjoin(HOD_in(?V), ?X), ?X)) ∧
+   (∃P leq top Gr Fl K I.
+       symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+       generic_over(?V, Fn(?X), Fn_order(?X), K) ∧
+       Extension(?V, Fn(?X), K, I) ∧
+       generic_over(HOD_in(?V), P, leq, I) ∧ (∀z. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, z) ⟷ Adjoin(HOD_in(?V), ?X, z)))</pre>
+</details>
+</article>
+<article id="rD"><a class="top" href="#top">Index ↑</a><h3><strong>Theorem D</strong> &nbsp; One system for all the ground sets</h3><p>For each η &gt; 0 the system and invariant name are chosen before X. The individual and simultaneous conclusions hold for the indicated generics. The algebra uses infinitary terms evaluated at every coordinate. The main inclusion of H(X) in the symmetric model uses minimality. The reverse inclusion uses direct evaluation of supported names.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Theorem_D.thy">Theorem_D.thy</a><a href="WOC_Stage4/WOC_Isabelle/Uniform_Algebra.thy">Uniform_Algebra.thy</a><a href="WOC_Stage4/WOC_Isabelle/Uniform_Names.thy">Uniform_Names.thy</a><a href="WOC_Stage4/WOC_Isabelle/Uniform_Filter.thy">Uniform_Filter.thy</a></div>
+<details><summary>Statement_Theorem_D</summary>
+<pre>⟦inner_model(?V); Ord(?η); 0 &lt; ?η⟧
+⟹ ∃C leq bot top Gr Fl τ Q Qleq.
+      HOD_in(?V, C) ∧
+      HOD_in(?V, leq) ∧
+      Boolean_algebra(C, leq, bot, top) ∧
+      complete_in(HOD_in(?V), C, leq) ∧
+      countably_generated_in(HOD_in(?V), C, leq, bot, top) ∧
+      Q = C - {bot} ∧
+      Qleq = leq ∩ Q × Q ∧
+      symmetric_system_in(HOD_in(?V), Q, Qleq, top, Gr, Fl) ∧
+      countable_in(HOD_in(?V), Gr) ∧
+      HOD_in(?V, τ) ∧
+      HS_name(Q, Gr, Fl, τ) ∧
+      (∀a∈Gr. act(a, τ) = τ) ∧
+      (∀X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ⟶
+           (∃ι. Adjoin(HOD_in(?V), X, ι) ∧
+                P_name(Fn(X), ι) ∧
+                (∀G. generic_over(Adjoin(HOD_in(?V), X), Fn(X), Fn_order(X), G) ⟶ witnesses(HOD_in(?V), Q, Qleq, Gr, Fl, τ, X, G, val(G, ι))))) ∧
+      (∃ι. ?V(ι) ∧
+           P_name(Fn(Seg(?V, ?η)), ι) ∧
+           (∀K. generic_over(?V, Fn(Seg(?V, ?η)), Fn_order(Seg(?V, ?η)), K) ⟶
+                function(val(K, ι)) ∧
+                (∀X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ⟶
+                     X ∈ domain(val(K, ι)) ∧
+                     (∃G. generic_over(Adjoin(HOD_in(?V), X), Fn(X), Fn_order(X), G) ∧
+                          witnesses(HOD_in(?V), Q, Qleq, Gr, Fl, τ, X, G, val(K, ι) ` X))))) ∧
+      (∀a. ?V(a) ∧ a ∈ Vset(?η) ⟶ (∃X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ∧ (∀x. Adjoin(HOD_in(?V), a, x) ⟷ Adjoin(HOD_in(?V), X, x))))</pre>
+</details>
+<details><summary>Statement_Theorem_D_for_elements</summary>
+<pre>⟦inner_model(?V); Ord(?η); 0 &lt; ?η⟧
+⟹ ∃P leq top Gr Fl.
+      symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+      (∀K a. generic_over(?V, Fn(Seg(?V, ?η)), Fn_order(Seg(?V, ?η)), K) ∧ ?V(a) ∧ a ∈ Vset(?η) ⟶
+             (∃I. Extension(?V, Fn(Seg(?V, ?η)), K, I) ∧
+                  generic_over(HOD_in(?V), P, leq, I) ∧ (∀x. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, x) ⟷ Adjoin(HOD_in(?V), a, x))))</pre>
+</details>
+</article>
+<h2>Results in §§3–7</h2>
+<article id="r3-1"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 3.1</strong> &nbsp; The countdown</h3><p>The family of cofinal sequences is a parameter. Its members need not start at zero. The case of ω is also given separately.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Lemma_3_1_General.thy">Lemma_3_1_General.thy</a><a href="WOC_Stage4/WOC_Isabelle/Lemma_3_1.thy">Lemma_3_1.thy</a></div>
+<details><summary>Statement_Lemma_3_1</summary>
+<pre>⟦Ord(?Λ); well_ord(?F, ?R); unbounded_family(?F); ∀ζ. ζ ≤ ?Λ ∧ cofinality_omega(ζ) ⟶ cofinal_seq(?b ` ζ, ζ)⟧
+⟹ ∃d∈infinite_subsets(?Λ) → ω.
+      (∀a∈infinite_subsets(?Λ). 0 &lt; d ` a ⟶ d ` S(a) = d ` a #- 1) ∧
+      (∀a∈infinite_subsets(?Λ). ∀r∈ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈ω. i ≤ r ⟶ d ` (S^(j #+ i) (a)) = r #- i)) ∧
+      (∀a∈infinite_subsets(?Λ). ∀c∈infinite_subsets(?Λ). first_members(a) = first_members(c) ⟶ d ` a = d ` c)</pre>
+</details>
+<details><summary>Statement_Lemma_3_1_for_omega</summary>
+<pre>⟦well_ord(?F, ?R); unbounded_family(?F)⟧ ⟹ ¬ ω → (ω)⇧ω</pre>
+</details>
+</article>
+<article id="r3-2"><a class="top" href="#top">Index ↑</a><h3><strong>Corollary 3.2</strong> &nbsp; Proper colorings and recurrent words</h3><p>The construction repairs successive letters of a universal sequence. The paper concatenates proper words with separating letters when needed.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Corollary_3_2.thy">Corollary_3_2.thy</a></div>
+<details><summary>Statement_Corollary_3_2</summary>
+<pre>⟦WOC; Ord(?Λ); 3 ≤ ?k; ?k ≤ ω⟧
+⟹ ∃c∈infinite_subsets(?Λ) → ?k.
+      proper_coloring(?Λ, c) ∧
+      (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ?k. proper_word(n, s) ⟶ (∀q∈ω. ∃j∈ω. q ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)))</pre>
+</details>
+</article>
+<article id="r4-1"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 4.1</strong> &nbsp; Branches over successive tails</h3><p>The proof follows the alternative after Lemma 5.5. A finite test is delayed until the sequence code fits the length bound. The separate proof using a strict jump in the supremum of recursive tree ranks remains to be formalized.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Lemma_4_1.thy">Lemma_4_1.thy</a><a href="WOC_Stage4/WOC_Isabelle/Recursive_In.thy">Recursive_In.thy</a></div>
+<details><summary>Statement_Lemma_4_1</summary>
+<pre>⟦?p ∈ bij(ω × ω, ω); recursive_in(0, 2, λa∈2 → ω. ?p ` ⟨a ` 0, a ` 1⟩)⟧
+⟹ ¬ (∃d∈ω → ω → ω. ∀n∈ω. ∀T. recursive_tree(tail_code(?p, d, succ(n)), T) ∧ ill_founded(T) ⟶ (∃b∈ω → ω. (∀k∈ω. (λi∈k. b ` i) ∈ T) ∧ b ≤⇧* d ` n))</pre>
+</details>
+</article>
+<article id="r4-2"><a class="top" href="#top">Index ↑</a><h3><strong>Proposition 4.2</strong> &nbsp; Unboundedness from ordinal definability</h3><p>The parameters p and x are explicit. The relative form used in the third proof of A is also shown.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Section_4.thy">Section_4.thy</a><a href="WOC_Stage5/Relative_Tails.thy">Relative_Tails.thy</a></div>
+<details><summary>Statement_Proposition_4_2</summary>
+<pre>⟦OD([?p], ?X); ?x ∈ ?X; ∀A. A ⊆ ?X × (ω → ω) ∧ A ≠ 0 ∧ OD([?p], A) ⟶ (∃z∈A. OD([?p, ?x], z))⟧ ⟹ unbounded_family({f ∈ ω → ω . OD([?p, ?x], f)})</pre>
+</details>
+<details><summary>ground.Proposition_4_2_in</summary>
+<pre>⟦ground(?V); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?V(g); ?V(?p); ROD(?V, ?p, ?X); ?x ∈ ?X; ∀A∈RFamily(?V, ?p, ?X). ∃z∈A. ROD(?V, ⟨?p, ?x⟩, z)⟧
+⟹ unbounded_family(RReals(?V, ⟨?p, ?x⟩))</pre>
+</details>
+</article>
+<article id="r4-3"><a class="top" href="#top">Index ↑</a><h3><strong>Corollary 4.3</strong> &nbsp; A common parameter</h3><p>Under the covering hypothesis, the reals ordinal definable with one fixed additional parameter form an unbounded family.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Section_4.thy">Section_4.thy</a></div>
+<details><summary>Statement_Corollary_4_3</summary>
+<pre>⟦WOC; ?X ≠ 0; OD([], ?X); ∀W r. W ⊆ ?X × (ω → ω) ∧ well_ord(W, r) ⟶ (∃q∈?X. ∀z∈W. OD([q], z))⟧ ⟹ ∃q∈?X. unbounded_family({f ∈ ω → ω . OD([q], f)})</pre>
+</details>
+</article>
+<article id="r5-1"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 5.1</strong> &nbsp; Ranks on unbounded sets</h3><p>Includes well-foundedness, the minimum rule and invariance under bounded changes of domain.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Corollary_5_6.thy">Corollary_5_6.thy</a></div>
+<details><summary>Statement_Lemma_5_1</summary>
+<pre>⟦DC; Ord(?θ); ?θ ≠ 0; unbounded_in(ω⇩1, ?A); unbounded_in(ω⇩1, ?B)⟧ ⟹ wf(less_mod(ω⇩1, ?θ, ?A))</pre>
+<pre>⟦DC; Ord(?θ); ?θ ≠ 0; unbounded_in(ω⇩1, ?A); unbounded_in(ω⇩1, ?B); ?A ∩ ?B = 0; ?f ∈ ω⇩1 → ?θ⟧
+⟹ rank_on(ω⇩1, ?θ, ?A ∪ ?B, ?f) = rank_on(ω⇩1, ?θ, ?A, ?f) ∩ rank_on(ω⇩1, ?θ, ?B, ?f)</pre>
+<pre>⟦DC; Ord(?θ); ?θ ≠ 0; unbounded_in(ω⇩1, ?A); unbounded_in(ω⇩1, ?B); ?j ∈ ω⇩1; ∀i∈ω⇩1. ?j ≤ i ⟶ i ∈ ?A ⟷ i ∈ ?B⟧
+⟹ rank_on(ω⇩1, ?θ, ?A, ?f) = rank_on(ω⇩1, ?θ, ?B, ?f)</pre>
+</details>
+</article>
+<article id="r5-2"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 5.2</strong> &nbsp; Agreement on an unbounded set</h3><p>Equality of the ranks and the two families of full-rank sets suffices.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Corollary_5_6.thy">Corollary_5_6.thy</a></div>
+<details><summary>Statement_Lemma_5_2</summary>
+<pre>⟦DC; Ord(?θ); ?f ∈ ω⇩1 → ?θ; ?g ∈ ω⇩1 → ?θ; rank_on(ω⇩1, ?θ, ω⇩1, ?f) = rank_on(ω⇩1, ?θ, ω⇩1, ?g);
+ full_rank_sets(ω⇩1, ?θ, ?f) = full_rank_sets(ω⇩1, ?θ, ?g)⟧
+⟹ unbounded_in(ω⇩1, {i ∈ ω⇩1 . ?f ` i = ?g ` i})</pre>
+</details>
+</article>
+<article id="r5-3"><a class="top" href="#top">Index ↑</a><h3><strong>Theorem 5.3</strong> &nbsp; The covering lemma</h3><p>Both the product and the single-set cases are included. The formal orders are strict. The supplement compares the two ordinal bounds used to compute ranks.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Theorem_5_3.thy">Theorem_5_3.thy</a><a href="WOC_Stage4/WOC_Supplements/WOC_Ranks.thy">WOC_Ranks.thy</a></div>
+<details><summary>Statement_Theorem_5_3</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ; ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?r)⟧
+⟹ ∃q∈VV(?γ). ∃C R. OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ ?W ⊆ C ∧ C ⊆ VV(?γ) × (ω → ω) ∧ (∀z∈?W. OD([q], z))</pre>
+</details>
+<details><summary>Statement_Theorem_5_3_for_X</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ; ?W ⊆ VV(?γ); well_ord(?W, ?r)⟧ ⟹ ∃q∈VV(?γ). ∃C R. OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ ?W ⊆ C ∧ C ⊆ VV(?γ) ∧ (∀x∈?W. OD([q], x))</pre>
+</details>
+<details><summary>cover_construction.paper_rank_comparison</summary>
+<pre>⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+ ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+⟹ ?θ ≤ cover_construction.height(?κ, ?u)</pre>
+<pre>⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+ ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+⟹ cover_construction.pos(?κ, ?γ, ?u, ?z) ∈ ?κ → ?θ</pre>
+<pre>⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+ ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i)))); unbounded_in(?κ, ?A)⟧
+⟹ rank_on(?κ, ?θ, ?A, cover_construction.pos(?κ, ?γ, ?u, ?z)) =
+   rank_on(?κ, cover_construction.height(?κ, ?u), ?A, cover_construction.pos(?κ, ?γ, ?u, ?z))</pre>
+<pre>⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+ ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+⟹ rank_on(?κ, ?θ, ?κ, cover_construction.pos(?κ, ?γ, ?u, ?z)) = cover_construction.rnk(?κ, ?γ, ?u, ?z)</pre>
+<pre>⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+ ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+⟹ full_rank_sets(?κ, ?θ, cover_construction.pos(?κ, ?γ, ?u, ?z)) = cover_construction.sets(?κ, ?γ, ?u, ?z)</pre>
+</details>
+</article>
+<article id="r5-4"><a class="top" href="#top">Index ↑</a><h3><strong>Corollary 5.4</strong> &nbsp; A generic extension of HOD</h3><p>The inclusion of HOD with parameter q in H[G] uses a direct induction constructing names. The paper codes and collapses a transitive closure.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Corollary_5_4.thy">Corollary_5_4.thy</a></div>
+<details><summary>Statement_Corollary_5_4</summary>
+<pre>WOC ⟹
+∃P leq top G.
+   HOD([], P) ∧
+   HOD([], leq) ∧
+   forcing_notion(P, leq, top) ∧ generic_over_HOD(P, leq, G) ∧ unbounded_family({f ∈ ω → ω . ∃τ. HOD([], τ) ∧ P_name(P, τ) ∧ f = val(G, τ)})</pre>
+</details>
+<details><summary>Statement_HOD_q_is_an_extension</summary>
+<pre>∃P leq top G.
+   HOD([], P) ∧
+   HOD([], leq) ∧ forcing_notion(P, leq, top) ∧ generic_over_HOD(P, leq, G) ∧ (∀a. HOD([?q], a) ⟷ (∃τ. HOD([], τ) ∧ P_name(P, τ) ∧ a = val(G, τ)))</pre>
+</details>
+</article>
+<article id="r5-5"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 5.5</strong> &nbsp; The shift argument</h3><p>This combinatorial lemma is proved in ZF and is used in the second proof of A.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Lemma_5_5.thy">Lemma_5_5.thy</a></div>
+<details><summary>Statement_Lemma_5_5</summary>
+<pre>∃b∈(ω → ω → ω) → ω → ω. ¬ (∃y∈ω → ω → ω. ∀n∈ω. b ` (sh^succ(n) (y)) ≤⇧* y ` n)</pre>
+</details>
+</article>
+<article id="r5-6"><a class="top" href="#top">Index ↑</a><h3><strong>Corollary 5.6</strong> &nbsp; Uniform ordered covers</h3><p>One formula with parameter γ defines the covering function over a closed unbounded class of rank segments. The treatment of inputs outside the intended codes may differ.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Corollary_5_6.thy">Corollary_5_6.thy</a><a href="WOC_Stage4/WOC_Isabelle/Theorem_5_3.thy">Theorem_5_3.thy</a></div>
+<details><summary>Statement_Corollary_5_6</summary>
+<pre>DC ⟹
+(⋁F Cl φ.
+    (∀γ. ω⇩1 ≤ γ ⟶
+         (∃B. F(γ) ∈ VV(γ) → B) ∧
+         (∀u∈VV(γ). ∃C R. F(γ) ` u = ⟨C, R⟩ ∧ C ⊆ VV(γ) × (ω → ω) ∧ well_ord(C, R)) ∧
+         (∀W r. W ⊆ VV(γ) × (ω → ω) ∧ well_ord(W, r) ⟶ (∃u∈VV(γ). ∃C R. F(γ) ` u = ⟨C, R⟩ ∧ W ⊆ C))) ∧
+    φ ∈ formula ∧ Closed_Unbounded(Cl) ∧ (∀θ. Cl(θ) ⟶ (∀γ∈Vset(θ). ∀y∈Vset(θ). y = F(γ) ⟷ sats(Vset(θ), φ, [y, γ]))))</pre>
+</details>
+</article>
+<article id="r6-1"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 6.1</strong> &nbsp; Computing the same cover</h3><p>The supplementary decoder reconstructs the covers from the actual codes in both domains. The rank calculation includes the bound used in the paper.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Lemma_6_1.thy">Lemma_6_1.thy</a><a href="WOC_Stage4/WOC_Supplements/WOC_Decode.thy">WOC_Decode.thy</a></div>
+<details><summary>Statement_Lemma_6_1</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ⟧
+⟹ (⋁F. ⋀N. (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ C ⊆ VV(?γ) × (ω → ω)) ∧
+            (∀W r. W ⊆ VV(?γ) × (ω → ω) ∧ well_ord(W, r) ⟶ (∃q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ W ⊆ C)) ∧
+            (inner_model(N) ∧ N(VV(?γ)) ⟶ N(F) ∧ (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ N(C) ∧ N(R))))</pre>
+</details>
+<details><summary>Statement_Lemma_6_1_for_X</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ⟧
+⟹ (⋁F. ⋀N. (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ C ⊆ VV(?γ)) ∧
+            (∀W r. W ⊆ VV(?γ) ∧ well_ord(W, r) ⟶ (∃q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ W ⊆ C)) ∧
+            (inner_model(N) ∧ N(VV(?γ)) ⟶ N(F) ∧ (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ N(C) ∧ N(R))))</pre>
+</details>
+<details><summary>Statement_Lemma_6_1_ranks</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+ ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i))))⟧
+⟹ ?N(ω⇩1 → ?θ)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+ ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i)))); unbounded_in(ω⇩1, ?A)⟧
+⟹ ?N(λf∈ω⇩1 → ?θ. rank_on(ω⇩1, ?θ, ?A, f))</pre>
+</details>
+<details><summary>Lemma_6_1_Z</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?q ∈ VV(?γ)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?N(?q)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?W ⊆ Cov(?γ, ?q)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧
+⟹ well_ord(Cov(?γ, ?q), Cov_order(?γ, ?q))</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧
+⟹ decode_Z(?N, ?γ, ?q) = ⟨Cov(?γ, ?q), Cov_order(?γ, ?q)⟩</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?N(decode_Z(?N, ?γ, ?q))</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧
+⟹ ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))</pre>
+</details>
+<details><summary>Lemma_6_1_X</summary>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?q ∈ VV(?γ)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?N(?q)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?W ⊆ CovX(?γ, ?q)</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ well_ord(CovX(?γ, ?q), CovX_order(?γ, ?q))</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧
+⟹ decode_X(?N, ?γ, ?q) = ⟨CovX(?γ, ?q), CovX_order(?γ, ?q)⟩</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?N(decode_X(?N, ?γ, ?q))</pre>
+<pre>⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧
+⟹ ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))</pre>
+</details>
+</article>
+<article id="r6-2"><a class="top" href="#top">Index ↑</a><h3><strong>Proposition 6.2</strong> &nbsp; Choice inside the inner model</h3><p>Choice for well-ordered families of nonempty subsets of X transfers. The internal SVC(X) assumption gives the full WOC conclusion.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Proposition_6_2.thy">Proposition_6_2.thy</a><a href="WOC_Stage5/Ground_Transfer.thy">Ground_Transfer.thy</a></div>
+<details><summary>Statement_Proposition_6_2</summary>
+<pre>⟦WOC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ))⟧ ⟹ ∀τ A. Ord(τ) ∧ ?N(A) ∧ (∀i∈τ. A ` i ≠ 0 ∧ A ` i ⊆ VV(?γ)) ⟶ (∃g. ?N(g) ∧ (∀i∈τ. g ` i ∈ A ` i))</pre>
+<pre>⟦WOC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); SVC_in(?N, VV(?γ))⟧ ⟹ WOC_in(?N)</pre>
+</details>
+</article>
+<article id="r6-3"><a class="top" href="#top">Index ↑</a><h3><strong>Proposition 6.3</strong> &nbsp; Small violations of choice</h3><p>One proof uses SVC to obtain ordered covers. Another uses ordinal definability (OD), as in the paper. The third proof of A uses the internal OD argument. The relative theorem assumes agreement on Baire reals, discharged by rank in the required instance.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Proposition_6_3.thy">Proposition_6_3.thy</a><a href="WOC_Stage4/WOC_Supplements/WOC_OD.thy">WOC_OD.thy</a><a href="WOC_Stage5/Relative_SVC.thy">Relative_SVC.thy</a><a href="WOC_Stage5/Third_Proof.thy">Third_Proof.thy</a></div>
+<details><summary>Statement_Proposition_6_3</summary>
+<pre>⟦WOC; SVC(?T)⟧ ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)</pre>
+</details>
+<details><summary>Proposition_6_3_OD</summary>
+<pre>⟦WOC; SVC(?T)⟧ ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)</pre>
+</details>
+<details><summary>Proposition_6_3_in</summary>
+<pre>⟦inner_model(?N); ⋀g. g ∈ (∏_∈ω. ω) ⟹ ?N(g); ?N(?X); WOC_in(?N); SVC_in(?N, ?X)⟧ ⟹ ∃F R. order_witness_in(?N, F, R) ∧ baire_unbounded_in(?N, F)</pre>
+</details>
+<details><summary>inside_6_3</summary>
+<pre>⟦inner_model(Adjoin(HOD([]), VV(csucc(ω)))); Adjoin(HOD([]), VV(csucc(ω)), VV(csucc(ω))); WOC_in(Adjoin(HOD([]), VV(csucc(ω))));
+ SVC_in(Adjoin(HOD([]), VV(csucc(ω))), VV(csucc(ω)))⟧
+⟹ ∃F R. order_witness_in(Adjoin(HOD([]), VV(csucc(ω))), F, R) ∧ baire_unbounded_in(Adjoin(HOD([]), VV(csucc(ω))), F)</pre>
+</details>
+</article>
+<article id="r7-1"><a class="top" href="#top">Index ↑</a><h3><strong>Lemma 7.1</strong> &nbsp; Deciding a supported name</h3><p>The proof constructs the decided value by recursively collecting possible values of subnames. The paper uses separation within a rank bound.</p>
+<div class="src"><a href="WOC_Stage4/WOC_Isabelle/Lemma_7_1.thy">Lemma_7_1.thy</a></div>
+<details><summary>Statement_Lemma_7_1</summary>
+<pre>⟦?X ≠ 0; hereditarily_supported(?X, ?ρ); ?s ∈ Fin(ω); supports(?X, ?s, ?ρ); ?p ∈ Fn(?X); ?s ⊆ domain(?p)⟧
+⟹ ∃z∈Vset(succ(name_rank(?ρ))). ?p ∈ forces_equal(Fn(?X), Fn_order(?X), ⟨?ρ, check(0, z)⟩)</pre>
+</details>
+</article>
+<h2 id="scope">Scope and proof conventions</h2>
+<p><strong>Class models.</strong> A class is represented by a predicate. The inner-model criterion uses transitivity, almost universality and Gödel closure. ZFC in an inner model adds internal choice. Ordinal definability uses satisfaction in rank segments with the displayed parameters. H(X) means adjoining X to H. The formalization proves the needed instances of closure and definability.</p>
+<p><strong>Theorem C.</strong> For its second assertion, X is computed in V at height γ + ω₁<sup>V</sup> + 1. The forcing is finite partial maps from ω to X, ordered by extension. For every V-generic K for this forcing, the theorem produces a witnessing filter I in V[K]. A separate theorem supplies both filters when the collection of subsets of this forcing belonging to V admits an injection into ω externally. This countability hypothesis occurs only in that extra existence theorem.</p>
+<p><strong>Theorem D.</strong> For each eligible X the forcing is finite partial maps from ω to X over H(X), with H the HOD of V. For the simultaneous statement use finite partial maps from ω to the rank segment of height η in V, over V. The checked results specify names and their values for every such generic. They do not assert that arbitrary generics exist in the ambient universe.</p>
+<p><strong>Further work.</strong> Other differences include the proof of closure when adjoining a set, the coding of SVC witnesses, and the direct cover on X in the joint transfer argument. Additional work would be needed to verify every printed argument, including the Truss and Shani model applications, the deduction concerning L[y], the alternative transfer of the partition relation, and the supplementary name and density arguments in §7 and the appendix.</p>
+<p><strong>Audit reports.</strong> The files contain the exported statements, definitions and dependency checks. The sources and the Isabelle build are authoritative.</p>
+<p class="src"><a href="Evidence/Build.txt">Build log</a><a href="Evidence/Parent.txt">WOC and supplements</a><a href="Evidence/Stage5.txt">Stage 5</a><a href="README.md">Replay and credits</a><a href="#top">Index ↑</a></p>
+</main>
+</body></html>

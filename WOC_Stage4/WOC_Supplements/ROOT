@@ -1,0 +1,3 @@
+session WOC_Supplements = WOC +
+  theories
+    WOC_Supplement_Check

@@ -1,0 +1,290 @@
+Isabelle2026
+Started at Tue Dec 29 02:19:51 GMT-8 2026 (polyml-5.9.2_x86_64_32-linux on linux-host)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64_32-linux"
+ML_HOME="<Isabelle2026>/contrib/polyml-5.9.2-6/x86_64_32-linux"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session FOL/FOL
+Session FOL/ZF (main timing)
+Session FOL/ZF-Constructible
+Session Unsorted/WOC
+Session Unsorted/WOC_Supplements
+Session Unsorted/WOC_Stage5
+Building Pure ...
+Pure: theory Pure
+Pure: theory ML_Bootstrap
+Pure: theory Pure.Sessions
+Pure: theory Pure 100% (0.928s cumulated time)
+Pure: theory ML_Bootstrap 100% (0.009s cumulated time)
+Pure: theory Pure.Sessions 100% (0.002s cumulated time)
+Timing Pure (1 threads, 0.999s elapsed time, 1.029s cpu time, 0.024s GC time, factor 1.03)
+Finished Pure (0:00:28 elapsed time, 0:00:27 cpu time, factor 0.97)
+Building ZF ...
+ZF: theory IFOL
+ZF: theory FOL
+ZF: theory IFOL 100% (1.607s cumulated time)
+ZF: theory ZF.ZF_Base
+ZF: theory ZF.upair
+ZF: theory ZF.pair
+ZF: theory ZF.Bool
+ZF: theory ZF.equalities
+ZF: theory FOL 100% (2.053s cumulated time)
+ZF: theory ZF.ZF_Base 100% (1.385s cumulated time)
+ZF: theory ZF.upair 100% (0.529s cumulated time)
+ZF: theory ZF.pair 100% (0.101s cumulated time)
+ZF: theory ZF.Fixedpt
+ZF: theory ZF.Sum
+ZF: theory ZF.func
+ZF: theory ZF.equalities 100% (0.964s cumulated time)
+ZF: theory ZF.Fixedpt 100% (0.921s cumulated time)
+ZF: theory ZF.Bool 100% (0.154s cumulated time)
+ZF: theory ZF.Sum 100% (0.587s cumulated time)
+ZF: theory ZF.QPair
+ZF: theory ZF.Perm
+ZF: theory ZF.Trancl
+ZF: theory ZF.EquivClass
+ZF: theory ZF.WF
+ZF: theory ZF.Order
+ZF: theory ZF.Ordinal
+ZF: theory ZF.func 100% (1.321s cumulated time)
+ZF: theory ZF.QPair 100% (0.416s cumulated time)
+ZF: theory ZF.Perm 100% (1.183s cumulated time)
+ZF: theory ZF.Trancl 100% (0.264s cumulated time)
+ZF: theory ZF.WF 100% (0.861s cumulated time)
+ZF: theory ZF.EquivClass 100% (0.372s cumulated time)
+ZF: theory ZF.OrdQuant
+ZF: theory ZF.Nat
+ZF: theory ZF.Inductive
+ZF: theory ZF.Epsilon
+ZF: theory ZF.Ordinal 100% (1.539s cumulated time)
+ZF: theory ZF.OrdQuant 100% (0.340s cumulated time)
+ZF: theory ZF.Nat 100% (0.194s cumulated time)
+ZF: theory ZF.Finite
+ZF: theory ZF.Inductive 100% (0.774s cumulated time)
+ZF: theory ZF.Epsilon 100% (0.362s cumulated time)
+ZF: theory ZF.Finite 100% (0.204s cumulated time)
+ZF: theory ZF.OrderArith
+ZF: theory ZF.Order 100% (5.358s cumulated time)
+ZF: theory ZF.OrderType
+ZF: theory ZF.OrderArith 100% (1.942s cumulated time)
+ZF: theory ZF.Cardinal
+ZF: theory ZF.OrderType 100% (2.038s cumulated time)
+ZF: theory ZF.Univ
+ZF: theory ZF.QUniv
+ZF: theory ZF.Arith
+ZF: theory ZF.Datatype
+ZF: theory ZF.ArithSimp
+ZF: theory ZF.Cardinal 100% (1.821s cumulated time)
+ZF: theory ZF.Univ 100% (0.510s cumulated time)
+ZF: theory ZF.QUniv 100% (0.138s cumulated time)
+ZF: theory ZF.Datatype 100% (0.325s cumulated time)
+ZF: theory ZF.Arith 100% (0.418s cumulated time)
+ZF: theory ZF.Int
+ZF: theory ZF.List
+ZF: theory ZF.CardinalArith
+ZF: theory ZF.ArithSimp 100% (0.786s cumulated time)
+ZF: theory ZF.Bin
+ZF: theory ZF.Int 100% (2.241s cumulated time)
+ZF: theory ZF.CardinalArith 100% (1.454s cumulated time)
+ZF: theory ZF.IntDiv
+ZF: theory ZF.List 100% (4.507s cumulated time)
+ZF: theory ZF.Bin 100% (1.154s cumulated time)
+ZF: theory ZF
+ZF: theory ZF.AC
+ZF: theory ZF.Zorn
+ZF: theory ZF.IntDiv 100% (2.670s cumulated time)
+ZF: theory ZF 100% (0.098s cumulated time)
+ZF: theory ZF.AC 100% (0.057s cumulated time)
+ZF: theory ZF.Cardinal_AC
+ZF: theory ZF.InfDatatype
+ZF: theory ZFC
+ZF: theory ZF.Zorn 100% (1.008s cumulated time)
+ZF: theory ZF.Cardinal_AC 100% (0.288s cumulated time)
+ZF: theory ZF.InfDatatype 100% (0.069s cumulated time)
+ZF: theory ZFC 100%
+Timing ZF (5 threads, 33.852s elapsed time, 58.235s cpu time, 15.086s GC time, factor 1.72)
+Finished ZF (0:00:43 elapsed time, 0:01:15 cpu time, factor 1.72)
+Building WOC ...
+WOC: theory ZF-Constructible.MetaExists
+WOC: theory ZF-Constructible.Normal
+WOC: theory ZF-Constructible.Formula
+WOC: theory ZF-Constructible.Relative
+WOC: theory WOC.Lemma_3_1
+WOC: theory ZF-Constructible.Reflection
+WOC: theory ZF-Constructible.Normal 100% (0.796s cumulated time)
+WOC: theory ZF-Constructible.Reflection 100% (0.642s cumulated time)
+WOC: theory ZF-Constructible.MetaExists 100% (0.114s cumulated time)
+WOC: theory WOC.Lemma_5_5
+WOC: theory WOC.Lemma_3_1 100% (1.688s cumulated time)
+WOC: theory WOC.Theorem_A_from_Cover
+WOC: theory WOC.Lemma_3_1_General
+WOC: theory WOC.Recursive_In
+WOC: theory WOC.Definability
+WOC: theory WOC.Corollary_5_6
+WOC: theory WOC.Lemma_5_5 100% (1.285s cumulated time)
+WOC: theory WOC.Theorem_A_from_Cover 100% (0.437s cumulated time)
+WOC: theory ZF-Constructible.Formula 100% (3.215s cumulated time)
+WOC: theory WOC.Lemma_4_1
+WOC: theory WOC.Recursive_In 100% (1.624s cumulated time)
+WOC: theory WOC.Definability 100% (1.127s cumulated time)
+WOC: theory WOC.WOC_Implies_DC
+WOC: theory ZF-Constructible.Wellorderings
+WOC: theory ZF-Constructible.L_axioms
+WOC: theory WOC.WOC_Main_Theorem
+WOC: theory WOC.Proposition_6_3
+WOC: theory WOC.Corollary_5_6 100% (2.078s cumulated time)
+WOC: theory WOC.WOC_Implies_DC 100% (0.385s cumulated time)
+WOC: theory WOC.WOC_Main_Theorem 100% (0.012s cumulated time)
+WOC: theory WOC.Lemma_4_1 100% (1.799s cumulated time)
+WOC: theory WOC.Proposition_6_3 100% (0.525s cumulated time)
+WOC: theory ZF-Constructible.Relative 100% (6.124s cumulated time)
+WOC: theory ZF-Constructible.WFrec
+WOC: theory WOC.Inner_Models
+WOC: theory ZF-Constructible.WF_absolute
+WOC: theory WOC.Theorem_B
+WOC: theory WOC.Lemma_3_1_General 100% (5.072s cumulated time)
+WOC: theory ZF-Constructible.L_axioms 100% (2.040s cumulated time)
+WOC: theory ZF-Constructible.Wellorderings 100% (1.303s cumulated time)
+WOC: theory ZF-Constructible.WFrec 100% (1.028s cumulated time)
+WOC: theory WOC.Inner_Model_Operations
+WOC: theory ZF-Constructible.Separation
+WOC: theory WOC.Inner_Model_Axioms
+WOC: theory WOC.Inner_Model_Recursion
+WOC: theory WOC.Inner_Model_Formulas
+WOC: theory WOC.Inner_Models 100% (1.500s cumulated time)
+WOC: theory WOC.Inner_Model_Operations 100% (0.665s cumulated time)
+WOC: theory WOC.Inner_Model_Recursion 100% (0.628s cumulated time)
+WOC: theory ZF-Constructible.WF_absolute 100% (1.624s cumulated time)
+WOC: theory WOC.Inner_Model_Axioms 100% (0.268s cumulated time)
+WOC: theory WOC.Corollary_3_2
+WOC: theory WOC.Shift_Graph
+WOC: theory WOC.Adjoining_a_Set
+WOC: theory ZF-Constructible.AC_in_L
+WOC: theory WOC.Theorem_B 100% (2.552s cumulated time)
+WOC: theory WOC.Corollary_3_2 100% (1.141s cumulated time)
+WOC: theory ZF-Constructible.Separation 100% (3.241s cumulated time)
+WOC: theory WOC.Inner_Model_Formulas 100% (1.248s cumulated time)
+WOC: theory WOC.Definable_Operations
+WOC: theory WOC.HOD_in_V
+WOC: theory WOC.Ordinal_Definability
+WOC: theory ZF-Constructible.AC_in_L 100% (0.546s cumulated time)
+WOC: theory WOC.Definable_Operations 100% (0.718s cumulated time)
+WOC: theory WOC.Adjoining_a_Set 100% (1.586s cumulated time)
+WOC: theory WOC.Theorem_5_3
+WOC: theory WOC.Lemma_6_1
+WOC: theory WOC.Section_4
+WOC: theory WOC.Shift_Graph 100% (2.904s cumulated time)
+WOC: theory WOC.Ordinal_Definability 100% (0.570s cumulated time)
+WOC: theory WOC.Theorem_5_3 100% (0.344s cumulated time)
+WOC: theory WOC.HOD_in_V 100% (1.453s cumulated time)
+WOC: theory WOC.Proposition_6_2
+WOC: theory WOC.Lemma_6_1 100% (2.314s cumulated time)
+WOC: theory WOC.Proposition_6_2 100% (0.429s cumulated time)
+WOC: theory WOC.Corollary_5_4
+WOC: theory WOC.Section_4 100% (7.958s cumulated time)
+WOC: theory WOC.Symmetric_Systems
+WOC: theory WOC.Theorem_C
+WOC: theory WOC.Symmetric_Models
+WOC: theory WOC.Corollary_5_4 100% (0.510s cumulated time)
+WOC: theory WOC.Theorem_C 100% (0.768s cumulated time)
+WOC: theory WOC.Symmetric_Systems 100% (0.843s cumulated time)
+WOC: theory WOC.Finite_Conditions
+WOC: theory WOC.Symmetric_Models 100% (4.515s cumulated time)
+WOC: theory WOC.Lemma_7_1
+WOC: theory WOC.Uniform_Algebra
+WOC: theory WOC.Finite_Conditions 100% (1.523s cumulated time)
+WOC: theory WOC.Uniform_System
+WOC: theory WOC.Uniform_Algebra 100% (1.883s cumulated time)
+WOC: theory WOC.Lemma_7_1 100% (0.970s cumulated time)
+WOC: theory WOC.Uniform_Names
+WOC: theory WOC.Uniform_System 100% (1.733s cumulated time)
+WOC: theory WOC.Uniform_Filter
+WOC: theory WOC.Theorem_D
+WOC: theory WOC.Uniform_Names 100% (0.825s cumulated time)
+WOC: theory WOC.Uniform_Filter 100% (0.886s cumulated time)
+WOC: theory WOC.Statements
+WOC: theory WOC.Theorem_D 100% (1.194s cumulated time)
+WOC: theory WOC.Tests
+WOC: theory WOC.Statements 100% (1.887s cumulated time)
+WOC: theory WOC.Tests 100% (6.473s cumulated time)
+Timing WOC (5 threads, 48.452s elapsed time, 100.241s cpu time, 22.084s GC time, factor 2.07)
+Finished WOC (0:01:02 elapsed time, 0:02:05 cpu time, factor 2.00)
+Building WOC_Supplements ...
+WOC_Supplements: theory WOC_Supplements.WOC_Filters
+WOC_Supplements: theory WOC_Supplements.WOC_Lift
+WOC_Supplements: theory WOC_Supplements.WOC_OD
+WOC_Supplements: theory WOC_Supplements.WOC_Ranks
+WOC_Supplements: theory WOC_Supplements.WOC_Check
+WOC_Supplements: theory WOC_Supplements.WOC_Words
+WOC_Supplements: theory WOC_Supplements.WOC_Decode
+WOC_Supplements: theory WOC_Supplements.WOC_Check 100% (1.190s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Ranks 100% (0.319s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Decode 100% (0.850s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Words 100% (0.546s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Lift 100% (0.247s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Filters 100% (0.351s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Supplement_Check
+WOC_Supplements: theory WOC_Supplements.WOC_OD 100% (5.018s cumulated time)
+WOC_Supplements: theory WOC_Supplements.WOC_Supplement_Check 100% (0.300s cumulated time)
+Timing WOC_Supplements (5 threads, 5.410s elapsed time, 9.140s cpu time, 0.523s GC time, factor 1.69)
+Finished WOC_Supplements (0:00:08 elapsed time, 0:00:12 cpu time, factor 1.49)
+Running WOC_Stage5 ...
+WOC_Stage5: theory WOC_Stage5.Stage5_Start
+WOC_Stage5: theory WOC_Stage5.Ground_Projections
+WOC_Stage5: theory WOC_Stage5.Ground_Omega
+WOC_Stage5: theory WOC_Stage5.Relative_Branch
+WOC_Stage5: theory WOC_Stage5.Ground_Ranks
+WOC_Stage5: theory WOC_Stage5.Ground_DC
+WOC_Stage5: theory WOC_Stage5.Stage5_Start 100% (1.864s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Agreement
+WOC_Stage5: theory WOC_Stage5.Relative_Formula_Order
+WOC_Stage5: theory WOC_Stage5.Ground_Rank_Closure
+WOC_Stage5: theory WOC_Stage5.Relative_Lists
+WOC_Stage5: theory WOC_Stage5.Relative_OD
+WOC_Stage5: theory WOC_Stage5.Ground_Cover
+WOC_Stage5: theory WOC_Stage5.Ground_Bounds
+WOC_Stage5: theory WOC_Stage5.Relative_Sequences
+WOC_Stage5: theory WOC_Stage5.Relative_Lists 100% (0.242s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Formula_Order 100% (0.100s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Branch 100% (0.480s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Projections 100% (0.437s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Agreement 100% (0.274s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Ranks 100% (0.648s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Rank_Closure 100% (0.102s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Omega 100% (0.843s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Bounds 100% (0.349s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Definitions
+WOC_Stage5: theory WOC_Stage5.Ground_Transfer
+WOC_Stage5: theory WOC_Stage5.Relative_Codes
+WOC_Stage5: theory WOC_Stage5.Ground_SVC
+WOC_Stage5: theory WOC_Stage5.Relative_Tails
+WOC_Stage5: theory WOC_Stage5.Relative_Parameters
+WOC_Stage5: theory WOC_Stage5.Relative_OD 100% (1.163s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Definitions 100% (0.381s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Codes 100% (0.271s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Tails 100% (1.373s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_Sequences 100% (0.456s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Cover 100% (1.176s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_SVC 100% (0.107s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_SVC
+WOC_Stage5: theory WOC_Stage5.Third_Proof
+WOC_Stage5: theory WOC_Stage5.Common_Ground
+WOC_Stage5: theory WOC_Stage5.Stage5_Check
+WOC_Stage5: theory WOC_Stage5.Relative_Parameters 100% (0.208s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Relative_SVC 100% (0.351s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Third_Proof 100% (0.144s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_Transfer 100% (2.927s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Ground_DC 100% (4.538s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Common_Ground 100% (0.249s cumulated time)
+WOC_Stage5: theory WOC_Stage5.Stage5_Check 100% (0.577s cumulated time)
+Timing WOC_Stage5 (5 threads, 7.837s elapsed time, 20.087s cpu time, 3.954s GC time, factor 2.56)
+Finished WOC_Stage5 (0:00:08 elapsed time, 0:00:20 cpu time, factor 2.40)
+
+Finished at Tue Dec 29 02:22:33 GMT-8 2026
+0:02:42 elapsed time, 0:04:21 cpu time, factor 1.61
+SUCCESS: WOC, WOC_Supplements and WOC_Stage5 with full proof recording.

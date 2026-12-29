@@ -1,0 +1,1257 @@
+
+Theory "WOC_Supplements.WOC_Check" (in WOC_Supplements):
+
+Output (line 14 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+theorem audit_nb: ¬ (∀x∈?A. ?P(x)) ⟷ (∃x∈?A. ¬ ?P(x))
+
+Output (line 15 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+theorem audit_ne: ¬ (∃x∈?A. ?P(x)) ⟷ (∀x∈?A. ¬ ?P(x))
+
+Output (line 17 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+theorem headline_expanded:
+ ∀η A. Ord(η) ∧ function(A) ∧ domain(A) = η ∧ (∀i∈η. A ` i ≠ 0) ⟶ (∃g. g ∈ (∏i∈η. A ` i)) ⟹
+ ∃c∈{x ∈ Pow(ω) . ¬ Finite(x)} → 2. ∀H∈{x ∈ Pow(ω) . ¬ Finite(x)}. ∀i∈2. ∃a∈{x ∈ Pow(H) . ¬ Finite(x)}. c ` a = i
+
+Output (line 50 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+theorem abstract_uniformity:
+ ⟦WOC; Ord(?Λ)⟧
+ ⟹ ∃c∈infinite_subsets(?Λ) → ω.
+       (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+       (∀a∈infinite_subsets(?Λ). ∀b∈infinite_subsets(?Λ). first_members(a) = first_members(b) ⟶ c ` a = c ` b) ∧
+       (∀α H. ω ≤ α ∧ H ⊆ ?Λ ∧ α ≤ order_type(H) ⟶ (∀m∈ω. ∃x∈[H]⇧α. c ` x = m))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  all 40 WOC theories in scope (40)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  ZF in ancestry, no ZF.AC or ZFC
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Unexplained axiom names: []
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  all 494 axiom-table additions over the ZF theory are registered constant definitions
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  proof skipping disabled
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  oracle recording enabled
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  no transitive oracles for 2518 WOC static fact entries
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  no residual hypotheses, flex-flex pairs or extra sort hypotheses for 127 propositions under 93 names
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  no transitive oracle for any listed proposition
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  full proof recording enabled
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  every nondefinition axiom for main_theorem belongs to the base ZF theory
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Nondefinition axioms for main_theorem  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  every nondefinition axiom for all selected results belongs to the base ZF theory
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Nondefinition axioms for all selected results  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  every nondefinition axiom for the two separate audit lemmas belongs to the base ZF theory
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Nondefinition axioms for the two separate audit lemmas  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  no transitive oracle in the two audit lemmas
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  every nondefinition axiom for all WOC static facts belongs to the base ZF theory
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Nondefinition axioms for all WOC static facts  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  first route uses Lemma 4.1 via Proposition 4.2 and does not use Theorem_A or Theorem_A_from_cover
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  PASS  Proposition 6.3 uses the SVC cover and does not invoke Theorem_A
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Lemma_4_1  
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Proposition_4_2  Lemma_4_1.Lemma_4_1, Section_4.recursive_in_OD, Section_4.recursive_tree_OD, Section_4.recursive_tree_branch_OD
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for main_theorem  Lemma_3_1.Lemma_3_1, Lemma_5_5.Lemma_5_5, WOC_Main_Theorem.Theorem_A, Corollary_5_6.Corollary_5_6, Lemma_3_1.Lemma_3_1_coloring, WOC_Implies_DC.WOC_implies_DC, Lemma_5_5.some_tree_has_branch, Theorem_A_from_Cover.Theorem_A_from_cover
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Theorem_A  Lemma_5_5.Lemma_5_5, Corollary_5_6.Corollary_5_6, WOC_Implies_DC.WOC_implies_DC, Lemma_5_5.some_tree_has_branch, Theorem_A_from_Cover.Theorem_A_from_cover
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for First_proof_of_Theorem_A  Lemma_4_1.Lemma_4_1, Section_4.Corollary_4_3, Theorem_5_3.Theorem_5_3, Section_4.Proposition_4_2, Section_4.recursive_in_OD, Section_4.recursive_tree_OD, WOC_Implies_DC.WOC_implies_DC, Section_4.recursive_tree_branch_OD
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Proposition_6_3  Lemma_5_5.Lemma_5_5, Lemma_5_5.some_tree_has_branch, Proposition_6_3.covering_from_SVC, Theorem_A_from_Cover.Theorem_A_from_cover
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Corollary_5_4  Lemma_4_1.Lemma_4_1, Corollary_5_4.Vopenka, Section_4.Corollary_4_3, Theorem_5_3.Theorem_5_3, Section_4.Proposition_4_2, Section_4.recursive_in_OD, Section_4.recursive_tree_OD, WOC_Implies_DC.WOC_implies_DC, Section_4.First_proof_of_Theorem_A, Section_4.recursive_tree_branch_OD
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Lemma_6_1  Lemma_6_1.cover_in_model.Co_eq, Lemma_6_1.cover_in_model.cover_in_N
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Proposition_6_2  Lemma_6_1.Lemma_6_1, WOC_Implies_DC.WOC_implies_DC, Lemma_6_1.cover_in_model.Co_eq, Proposition_6_2.Lemma_6_1_for_X, Lemma_6_1.cover_in_model.cover_in_N, Proposition_6_2.Proposition_6_2_choice
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Theorem_C  Lemma_6_1.Lemma_6_1, WOC_Implies_DC.WOC_implies_DC, Lemma_6_1.cover_in_model.Co_eq, Theorem_C.coding.SVC_in_Adjoin, Proposition_6_2.Lemma_6_1_for_X, Proposition_6_2.Proposition_6_2, Lemma_6_1.cover_in_model.cover_in_N, Proposition_6_2.Proposition_6_2_choice
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Theorem_C_symmetric  Theorem_D.uniform.individual, Theorem_D.uniform.simultaneous, Uniform_Filter.uniform_generic.Kf_val, Uniform_Filter.uniform_generic.N_in_symmetric, Uniform_Filter.uniform_generic.symmetric_in_N, Symmetric_Models.symmetric_generic.symmetric_model
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Lemma_7_1  
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Theorem_D  Theorem_D.uniform.individual, Theorem_D.uniform.simultaneous, Theorem_D.uniform.family_name_V, Uniform_Filter.uniform_generic.Kf_val, Uniform_Filter.uniform_generic.N_in_symmetric, Uniform_Filter.uniform_generic.symmetric_in_N, Symmetric_Models.symmetric_generic.symmetric_model
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Selected dependencies for Theorem_D_for_elements  Theorem_D.uniform.individual, Theorem_D.uniform.simultaneous, Uniform_Filter.uniform_generic.Kf_val, Uniform_Filter.uniform_generic.N_in_symmetric, Uniform_Filter.uniform_generic.symmetric_in_N, Symmetric_Models.symmetric_generic.symmetric_model
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  main_theorem  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ¬ omega_arrow
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_A  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_A_from_cover  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; covering_function(?X, ?C, ?Q)⟧ ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  First_proof_of_Theorem_A  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ∃q∈VV(ω⇩1). unbounded_family(OD_reals([q])) ∧ well_ord(OD_reals([q]), OD_order([q], OD_reals([q])))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  WOC_implies_DC  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ DC
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_3_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧
+  ⟹ ∃d∈infinite_subsets(ω) → ω.
+        (∀a∈infinite_subsets(ω). 0 < d ` a ⟶ d ` S(a) = d ` a #- 1) ∧
+        (∀a∈infinite_subsets(ω). ∀r∈ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈ω. i ≤ r ⟶ d ` (S^(j #+ i) (a)) = r #- i))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_3_1_coloring  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧ ⟹ ¬ omega_arrow
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_3_1_general  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦Ord(?Λ); well_ord(?F, ?R); unbounded_family(?F); ∀ζ. ζ ≤ ?Λ ∧ cofinality_omega(ζ) ⟶ cofinal_seq(?b ` ζ, ζ)⟧
+  ⟹ ∃d∈infinite_subsets(?Λ) → ω.
+        (∀a∈infinite_subsets(?Λ). 0 < d ` a ⟶ d ` S(a) = d ` a #- 1) ∧
+        (∀a∈infinite_subsets(?Λ). ∀r∈ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈ω. i ≤ r ⟶ d ` (S^(j #+ i) (a)) = r #- i)) ∧
+        (∀a∈infinite_subsets(?Λ). ∀c∈infinite_subsets(?Λ). first_members(a) = first_members(c) ⟶ d ` a = d ` c)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_B_coloring  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ)⟧
+  ⟹ ∃c∈infinite_subsets(?Λ) → ω.
+        (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+        (∀a∈infinite_subsets(?Λ). ∀a'∈infinite_subsets(?Λ). first_members(a) = first_members(a') ⟶ c ` a = c ` a')
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  every_color  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ∃c∈[?Λ]⇧?α → ω. ∀H∈[?Λ]⇧?β. ∀n∈ω. ∃a∈[H]⇧?α. c ` a = n
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_B  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ¬ ?Λ → (?β)⇧?α
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ¬ ?Λ → [?β]⇧?α⇘ω⇙
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_B_parity  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ)⟧ ⟹ ∃p∈infinite_subsets(?Λ) → 2. ∀a∈infinite_subsets(?Λ). ∃j∈ω. p ` (S^j (a)) ≠ p ` a
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  arrow_omega  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  omega_arrow ⟷ ω → (ω)⇧ω
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Corollary_3_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ); 3 ≤ ?k; ?k ≤ ω⟧
+  ⟹ ∃c∈infinite_subsets(?Λ) → ?k.
+        proper_coloring(?Λ, c) ∧
+        (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ?k. proper_word(n, s) ⟶ (∀q∈ω. ∃j∈ω. q ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Corollary_3_2_omega  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F); 3 ≤ ?k; ?k ≤ ω⟧
+  ⟹ ∃c∈infinite_subsets(ω) → ?k.
+        proper_coloring(ω, c) ∧
+        (∀a∈infinite_subsets(ω). ∀n∈ω. ∀s∈n → ?k. proper_word(n, s) ⟶ (∀q∈ω. ∃j∈ω. q ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  adjoining_changes_color  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?c ∈ infinite_subsets(ω) → 2; proper_coloring(ω, ?c); ?a ∈ infinite_subsets(ω); ?m ∈ ω; ?m ∉ ?a⟧ ⟹ ?c ` cons(?m, ?a) ≠ ?c ` ?a
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Sharpness  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦ω ≤ ?α; ?α ≤ ?Λ; WOC⟧ ⟹ colorable([?Λ]⇧?α, 3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦ω ≤ ?α; ?α ≤ ?Λ; constant_on_intervals⟧ ⟹ ¬ colorable([?Λ]⇧?α, 2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  three_colors_on_D  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦increasing(?x); ?y ∈ D(?x)⟧ ⟹ tone(ends(?x), ?y) ≠ tone(ends(?x), S(?y))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  three_colors_again  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧ ⟹ colorable([ω]⇧ω, 3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Shani_graph  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧
+  ⟹ ∃c∈Pow(ω) → 3.
+        (∀a∈Pow(ω). a ≠ 0 ⟶ c ` a ≠ c ` S(a)) ∧
+        (∀a∈infinite_subsets(ω). ∀n∈ω. ∀s∈n → 3. proper_word(n, s) ⟶ (∀q∈ω. ∃j∈ω. q ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Proposition_4_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦OD([?p], ?X); ?x ∈ ?X; ∀A∈OD_family(?p, ?X). ∃z∈A. OD([?p, ?x], z)⟧ ⟹ unbounded_family(OD_reals([?p, ?x]))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Corollary_4_3  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; OD([], ?X); ⋀W r. ⟦W ⊆ ?X × (ω → ω); well_ord(W, r)⟧ ⟹ ∃q∈?X. ∀z∈W. OD([q], z)⟧ ⟹ ∃q∈?X. unbounded_family(OD_reals([q]))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  rank_setup.less_mod_tail  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦rank_setup(?κ, ?θ); ?j ∈ ?κ; ?A ⊆ ?κ; ?B ⊆ ?κ; ⋀i. ⟦i ∈ ?κ; ?j ≤ i⟧ ⟹ i ∈ ?A ⟷ i ∈ ?B⟧ ⟹ less_mod(?κ, ?θ, ?A) = less_mod(?κ, ?θ, ?B)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  rank_setup.Lemma_5_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦rank_setup(?κ, ?θ); unbounded_in(?κ, ?A); unbounded_in(?κ, ?B); ?A ∩ ?B = 0; ?f ∈ ?κ → ?θ⟧
+  ⟹ rank_on(?κ, ?θ, ?A ∪ ?B, ?f) = rank_on(?κ, ?θ, ?A, ?f) ∩ rank_on(?κ, ?θ, ?B, ?f)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  rank_setup.Lemma_5_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦rank_setup(?κ, ?θ); ?f ∈ ?κ → ?θ; ?g ∈ ?κ → ?θ; rank_on(?κ, ?θ, ?κ, ?f) = rank_on(?κ, ?θ, ?κ, ?g);
+   full_rank_sets(?κ, ?θ, ?f) = full_rank_sets(?κ, ?θ, ?g)⟧
+  ⟹ unbounded_in(?κ, {i ∈ ?κ . ?f ` i = ?g ` i})
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_5_3  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?r)⟧
+  ⟹ ∃q∈VV(?γ). ∃C R. OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ ?W ⊆ C ∧ C ⊆ VV(?γ) × (ω → ω) ∧ (∀z∈?W. OD([q], z))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_5_3_for_X  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; ?W ⊆ VV(?γ); well_ord(?W, ?r)⟧ ⟹ ∃q∈VV(?γ). ∃C R. OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ ?W ⊆ C ∧ C ⊆ VV(?γ) ∧ (∀x∈?W. OD([q], x))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Vopenka  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ∃P leq top G.
+     HOD([], P) ∧
+     HOD([], leq) ∧ forcing_notion(P, leq, top) ∧ generic_over_HOD(P, leq, G) ∧ (∀a. HOD([?q], a) ⟷ (∃τ. HOD([], τ) ∧ P_name(P, τ) ∧ a = val(G, τ)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Corollary_5_4  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹
+  ∃P leq top G.
+     HOD([], P) ∧
+     HOD([], leq) ∧
+     forcing_notion(P, leq, top) ∧ generic_over_HOD(P, leq, G) ∧ unbounded_family({f ∈ ω → ω . ∃τ. HOD([], τ) ∧ P_name(P, τ) ∧ f = val(G, τ)})
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_5_5  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ∃b∈(ω → ω → ω) → ω → ω. ∀y∈ω → ω → ω. ¬ (∀n∈ω. b ` (sh^succ(n) (y)) ≤⇧* y ` n)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Corollary_5_6  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ⟧ ⟹ ∃C Q. covering_function(Vset(succ(?γ ++ ω⇩1)), C, Q)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Cover_definable  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  FUN[λe. Cover(hd(e))]
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Corollary_5_6_full  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ⟧ ⟹ ∀u∈VV(?γ). ∃C R. Cover(?γ) ` u = ⟨C, R⟩ ∧ C ⊆ VV(?γ) × (ω → ω) ∧ well_ord(C, R)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ⟧ ⟹ ∀W r. W ⊆ VV(?γ) × (ω → ω) ∧ well_ord(W, r) ⟶ (∃u∈VV(?γ). ∃C R. Cover(?γ) ` u = ⟨C, R⟩ ∧ W ⊆ C)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Proposition_6_3  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; SVC(?T)⟧ ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_6_1  (3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ))⟧ ⟹ ?N(Cover(?γ))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ)⟧ ⟹ ?N(Cov(?γ, ?q))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ)⟧ ⟹ ?N(Cov_order(?γ, ?q))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_6_1_for_X  (3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ))⟧ ⟹ ?N(CoverX(?γ))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ)⟧ ⟹ ?N(CovX(?γ, ?q))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ)⟧ ⟹ ?N(CovX_order(?γ, ?q))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_6_1_ranks  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i))))⟧
+  ⟹ ?N(ω⇩1 → ?θ)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i)))); unbounded_in(ω⇩1, ?A)⟧
+  ⟹ ?N(λf∈ω⇩1 → ?θ. rank_on(ω⇩1, ?θ, ?A, f))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Proposition_6_2_choice  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; inner_model(?N); ω⇩1 ≤ ?γ; ?N(VV(?γ)); Ord(?τ); ?N(?A); ∀i∈?τ. ?A ` i ≠ 0 ∧ ?A ` i ⊆ VV(?γ)⟧ ⟹ ∃g. ?N(g) ∧ (∀i∈?τ. g ` i ∈ ?A ` i)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Proposition_6_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; inner_model(?N); ω⇩1 ≤ ?γ; ?N(VV(?γ)); SVC_in(?N, VV(?γ))⟧ ⟹ WOC_in(?N)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_C  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; inner_model(?M); AC_in(?M); ω⇩1 ≤ ?γ⟧ ⟹ WOC_in(Adjoin(?M, VV(?γ)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; inner_model(?M); AC_in(?M); ω⇩1 ≤ ?γ⟧ ⟹ SVC_in(Adjoin(?M, VV(?γ)), VV(?γ))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_C_HOD  (5)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ)⟧ ⟹ inner_model(Adjoin(HOD([]), VV(?γ)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ)⟧ ⟹ Adjoin(HOD([]), VV(?γ), ?a)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ); ?f ∈ ω → ω⟧ ⟹ Adjoin(HOD([]), VV(?γ), ?f)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ)⟧ ⟹ WOC_in(Adjoin(HOD([]), VV(?γ)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ)⟧ ⟹ SVC_in(Adjoin(HOD([]), VV(?γ)), VV(?γ))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_C_symmetric  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); Ord(?η); 0 < ?η⟧
+  ⟹ ∃P leq top Gr Fl.
+        symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+        (∃R Rleq Rtop.
+            ?V(R) ∧
+            ?V(Rleq) ∧
+            forcing_notion(R, Rleq, Rtop) ∧
+            (∀K. generic_over(?V, R, Rleq, K) ⟶
+                 (∃I. Extension(?V, R, K, I) ∧
+                      generic_over(HOD_in(?V), P, leq, I) ∧
+                      (∀x. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, x) ⟷ Adjoin(HOD_in(?V), Seg(?V, ?η), x)))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_7_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?X ≠ 0; hereditarily_supported(?X, ?ρ); ?s ∈ Fin(ω); supports(?X, ?s, ?ρ); ?p ∈ Fn(?X); ?s ⊆ domain(?p)⟧
+  ⟹ ∃z∈Vset(succ(name_rank(?ρ))). forces_eq(?X, ?p, ?ρ, check(0, z))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_D  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); Ord(?η); 0 < ?η⟧
+  ⟹ ∃C leq bot top Gr Fl τ Q Qleq.
+        HOD_in(?V, C) ∧
+        HOD_in(?V, leq) ∧
+        Boolean_algebra(C, leq, bot, top) ∧
+        complete_in(HOD_in(?V), C, leq) ∧
+        countably_generated_in(HOD_in(?V), C, leq, bot, top) ∧
+        Q = C - {bot} ∧
+        Qleq = leq ∩ Q × Q ∧
+        symmetric_system_in(HOD_in(?V), Q, Qleq, top, Gr, Fl) ∧
+        countable_in(HOD_in(?V), Gr) ∧
+        HOD_in(?V, τ) ∧
+        HS_name(Q, Gr, Fl, τ) ∧
+        (∀a∈Gr. act(a, τ) = τ) ∧
+        (∀X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ⟶
+             (∃ι. Adjoin(HOD_in(?V), X, ι) ∧
+                  P_name(Fn(X), ι) ∧
+                  (∀G. generic_over(Adjoin(HOD_in(?V), X), Fn(X), Fn_order(X), G) ⟶ witnesses(HOD_in(?V), Q, Qleq, Gr, Fl, τ, X, G, val(G, ι))))) ∧
+        (∃ι. ?V(ι) ∧
+             P_name(Fn(Seg(?V, ?η)), ι) ∧
+             (∀K. generic_over(?V, Fn(Seg(?V, ?η)), Fn_order(Seg(?V, ?η)), K) ⟶
+                  function(val(K, ι)) ∧
+                  (∀X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ⟶
+                       X ∈ domain(val(K, ι)) ∧
+                       (∃G. generic_over(Adjoin(HOD_in(?V), X), Fn(X), Fn_order(X), G) ∧
+                            witnesses(HOD_in(?V), Q, Qleq, Gr, Fl, τ, X, G, val(K, ι) ` X))))) ∧
+        (∀a. ?V(a) ∧ a ∈ Vset(?η) ⟶ (∃X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ∧ (∀x. Adjoin(HOD_in(?V), a, x) ⟷ Adjoin(HOD_in(?V), X, x))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Theorem_D_for_elements  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); Ord(?η); 0 < ?η⟧
+  ⟹ ∃P leq top Gr Fl.
+        symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+        (∀K a. generic_over(?V, Fn(Seg(?V, ?η)), Fn_order(Seg(?V, ?η)), K) ∧ ?V(a) ∧ a ∈ Vset(?η) ⟶
+               (∃I. Extension(?V, Fn(Seg(?V, ?η)), K, I) ∧
+                    generic_over(HOD_in(?V), P, leq, I) ∧ (∀x. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, x) ⟷ Adjoin(HOD_in(?V), a, x))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  generic_filters_exist  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); ?M(?P); forcing_notion(?P, ?leq, ?top); ?p ∈ ?P; ?h ∈ inj({D ∈ Pow(?P) . ?M(D)}, ω)⟧ ⟹ ∃G. generic_over(?M, ?P, ?leq, G) ∧ ?p ∈ G
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_4_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?p ∈ bij(ω × ω, ω); recursive_in(0, 2, λa∈2 → ω. ?p ` ⟨a ` 0, a ` 1⟩)⟧
+  ⟹ ¬ (∃d∈ω → ω → ω. ∀n∈ω. ∀T. recursive_tree(tail_code(?p, d, succ(n)), T) ∧ ill_founded(T) ⟶ (∃b∈ω → ω. (∀k∈ω. (λi∈k. b ` i) ∈ T) ∧ b ≤⇧* d ` n))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Lemma_4_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?p ∈ bij(ω × ω, ω); recursive_in(0, 2, λa∈2 → ω. ?p ` ⟨a ` 0, a ` 1⟩)⟧
+  ⟹ ¬ (∃d∈ω → ω → ω. ∀n∈ω. ∀T. recursive_tree(tail_code(?p, d, succ(n)), T) ∧ ill_founded(T) ⟶ (∃b∈ω → ω. (∀k∈ω. (λi∈k. b ` i) ∈ T) ∧ b ≤⇧* d ` n))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  recursive_in_OD  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?y ∈ ω → ω; recursive_in({?y}, ?k, ?f)⟧ ⟹ OD([?y], ?f)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  recursive_tree_OD  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?y ∈ ω → ω; recursive_tree(?y, ?T)⟧ ⟹ OD([?y], ?T)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  recursive_tree_branch_OD  (3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?y ∈ ω → ω; recursive_tree(?y, ?T); ill_founded(?T)⟧ ⟹ OD([?y], tree_branch(?T))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?y ∈ ω → ω; recursive_tree(?y, ?T); ill_founded(?T)⟧ ⟹ tree_branch(?T) ∈ ω → ω
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?y ∈ ω → ω; recursive_tree(?y, ?T); ill_founded(?T)⟧ ⟹ ∀k∈ω. (λi∈k. tree_branch(?T) ` i) ∈ ?T
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  a_recursive_bijection  (3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  cantor_map ∈ bij(ω × ω, ω)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  recursive_in(0, 2, λa∈2 → ω. cantor_map ` ⟨a ` 0, a ` 1⟩)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?i ∈ ω; ?j ∈ ω⟧ ⟹ cantor_map ` ⟨?i, ?j⟩ = cantor(?i, ?j)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  ill_founded_means_branch  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  tree_on_omega(?T) ⟹ ill_founded(?T) ⟷ (∃b∈ω → ω. ∀k∈ω. (λi∈k. b ` i) ∈ ?T)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_A  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_omega_arrow  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ¬ ω → (ω)⇧ω
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_B  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ¬ ?Λ → (?β)⇧?α
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω ≤ ?α; ?α ≤ ?β; ?β ≤ ?Λ⟧ ⟹ ¬ ?Λ → [?β]⇧?α⇘ω⇙
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_B_coloring  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ)⟧
+  ⟹ ∃c∈infinite_subsets(?Λ) → ω.
+        (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+        (∀a∈infinite_subsets(?Λ). ∀b∈infinite_subsets(?Λ). first_members(a) = first_members(b) ⟶ c ` a = c ` b)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_B_two_colors  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ)⟧ ⟹ ∃p∈infinite_subsets(?Λ) → 2. ∀a∈infinite_subsets(?Λ). ∃j∈ω. p ` (S^j (a)) ≠ p ` a
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_3_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦Ord(?Λ); well_ord(?F, ?R); unbounded_family(?F); ∀ζ. ζ ≤ ?Λ ∧ cofinality_omega(ζ) ⟶ cofinal_seq(?b ` ζ, ζ)⟧
+  ⟹ ∃d∈infinite_subsets(?Λ) → ω.
+        (∀a∈infinite_subsets(?Λ). 0 < d ` a ⟶ d ` S(a) = d ` a #- 1) ∧
+        (∀a∈infinite_subsets(?Λ). ∀r∈ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈ω. i ≤ r ⟶ d ` (S^(j #+ i) (a)) = r #- i)) ∧
+        (∀a∈infinite_subsets(?Λ). ∀c∈infinite_subsets(?Λ). first_members(a) = first_members(c) ⟶ d ` a = d ` c)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_3_1_for_omega  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧ ⟹ ¬ ω → (ω)⇧ω
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Corollary_3_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ); 3 ≤ ?k; ?k ≤ ω⟧
+  ⟹ ∃c∈infinite_subsets(?Λ) → ?k.
+        proper_coloring(?Λ, c) ∧
+        (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ?k. proper_word(n, s) ⟶ (∀q∈ω. ∃j∈ω. q ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Sharpness  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦ω ≤ ?α; ?α ≤ ?Λ; WOC⟧ ⟹ colorable([?Λ]⇧?α, 3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦ω ≤ ?α; ?α ≤ ?Λ; constant_on_intervals⟧ ⟹ ¬ colorable([?Λ]⇧?α, 2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_three_colors_on_D  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?x ∈ ω → ω; ∀m∈ω. ∀n∈ω. m < n ⟶ ?x ` m < ?x ` n⟧ ⟹ ∃c∈D(?x) → 3. ∀y∈D(?x). S(y) ∈ D(?x) ⟶ c ` y ≠ c ` S(y)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_three_colors_again  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧ ⟹ colorable([ω]⇧ω, 3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Shani_graph  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦well_ord(?F, ?R); unbounded_family(?F)⟧
+  ⟹ ∃c∈Pow(ω) → 3.
+        (∀a∈Pow(ω). a ≠ 0 ⟶ c ` a ≠ c ` S(a)) ∧
+        (∀a∈infinite_subsets(ω). ∀n∈ω. ∀s∈n → 3. proper_word(n, s) ⟶ (∀q∈ω. ∃j∈ω. q ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Proposition_4_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦OD([?p], ?X); ?x ∈ ?X; ∀A. A ⊆ ?X × (ω → ω) ∧ A ≠ 0 ∧ OD([?p], A) ⟶ (∃z∈A. OD([?p, ?x], z))⟧ ⟹ unbounded_family({f ∈ ω → ω . OD([?p, ?x], f)})
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Corollary_4_3  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ?X ≠ 0; OD([], ?X); ∀W r. W ⊆ ?X × (ω → ω) ∧ well_ord(W, r) ⟶ (∃q∈?X. ∀z∈W. OD([q], z))⟧ ⟹ ∃q∈?X. unbounded_family({f ∈ ω → ω . OD([q], f)})
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_5_1  (3)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; Ord(?θ); ?θ ≠ 0; unbounded_in(ω⇩1, ?A); unbounded_in(ω⇩1, ?B)⟧ ⟹ wf(less_mod(ω⇩1, ?θ, ?A))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; Ord(?θ); ?θ ≠ 0; unbounded_in(ω⇩1, ?A); unbounded_in(ω⇩1, ?B); ?A ∩ ?B = 0; ?f ∈ ω⇩1 → ?θ⟧
+  ⟹ rank_on(ω⇩1, ?θ, ?A ∪ ?B, ?f) = rank_on(ω⇩1, ?θ, ?A, ?f) ∩ rank_on(ω⇩1, ?θ, ?B, ?f)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; Ord(?θ); ?θ ≠ 0; unbounded_in(ω⇩1, ?A); unbounded_in(ω⇩1, ?B); ?j ∈ ω⇩1; ∀i∈ω⇩1. ?j ≤ i ⟶ i ∈ ?A ⟷ i ∈ ?B⟧
+  ⟹ rank_on(ω⇩1, ?θ, ?A, ?f) = rank_on(ω⇩1, ?θ, ?B, ?f)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_5_2  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; Ord(?θ); ?f ∈ ω⇩1 → ?θ; ?g ∈ ω⇩1 → ?θ; rank_on(ω⇩1, ?θ, ω⇩1, ?f) = rank_on(ω⇩1, ?θ, ω⇩1, ?g);
+   full_rank_sets(ω⇩1, ?θ, ?f) = full_rank_sets(ω⇩1, ?θ, ?g)⟧
+  ⟹ unbounded_in(ω⇩1, {i ∈ ω⇩1 . ?f ` i = ?g ` i})
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_5_3  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?r)⟧
+  ⟹ ∃q∈VV(?γ). ∃C R. OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ ?W ⊆ C ∧ C ⊆ VV(?γ) × (ω → ω) ∧ (∀z∈?W. OD([q], z))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_5_3_for_X  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; ?W ⊆ VV(?γ); well_ord(?W, ?r)⟧ ⟹ ∃q∈VV(?γ). ∃C R. OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ ?W ⊆ C ∧ C ⊆ VV(?γ) ∧ (∀x∈?W. OD([q], x))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_WOC_implies_DC  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ DC
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_first_proof  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ∃q∈VV(ω⇩1). unbounded_family({f ∈ ω → ω . OD([q], f)}) ∧ (∃R. well_ord({f ∈ ω → ω . OD([q], f)}, R))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Corollary_5_4  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹
+  ∃P leq top G.
+     HOD([], P) ∧
+     HOD([], leq) ∧
+     forcing_notion(P, leq, top) ∧ generic_over_HOD(P, leq, G) ∧ unbounded_family({f ∈ ω → ω . ∃τ. HOD([], τ) ∧ P_name(P, τ) ∧ f = val(G, τ)})
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_HOD_q_is_an_extension  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ∃P leq top G.
+     HOD([], P) ∧
+     HOD([], leq) ∧ forcing_notion(P, leq, top) ∧ generic_over_HOD(P, leq, G) ∧ (∀a. HOD([?q], a) ⟷ (∃τ. HOD([], τ) ∧ P_name(P, τ) ∧ a = val(G, τ)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_5_5  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ∃b∈(ω → ω → ω) → ω → ω. ¬ (∃y∈ω → ω → ω. ∀n∈ω. b ` (sh^succ(n) (y)) ≤⇧* y ` n)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Corollary_5_6  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  DC ⟹
+  (⋁F Cl φ.
+      (∀γ. ω⇩1 ≤ γ ⟶
+           (∃B. F(γ) ∈ VV(γ) → B) ∧
+           (∀u∈VV(γ). ∃C R. F(γ) ` u = ⟨C, R⟩ ∧ C ⊆ VV(γ) × (ω → ω) ∧ well_ord(C, R)) ∧
+           (∀W r. W ⊆ VV(γ) × (ω → ω) ∧ well_ord(W, r) ⟶ (∃u∈VV(γ). ∃C R. F(γ) ` u = ⟨C, R⟩ ∧ W ⊆ C))) ∧
+      φ ∈ formula ∧ Closed_Unbounded(Cl) ∧ (∀θ. Cl(θ) ⟶ (∀γ∈Vset(θ). ∀y∈Vset(θ). y = F(γ) ⟷ sats(Vset(θ), φ, [y, γ]))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_6_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ⟧
+  ⟹ (⋁F. ⋀N. (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ C ⊆ VV(?γ) × (ω → ω)) ∧
+              (∀W r. W ⊆ VV(?γ) × (ω → ω) ∧ well_ord(W, r) ⟶ (∃q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ W ⊆ C)) ∧
+              (inner_model(N) ∧ N(VV(?γ)) ⟶ N(F) ∧ (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ N(C) ∧ N(R))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_6_1_for_X  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ⟧
+  ⟹ (⋁F. ⋀N. (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ OD([q], ⟨C, R⟩) ∧ well_ord(C, R) ∧ C ⊆ VV(?γ)) ∧
+              (∀W r. W ⊆ VV(?γ) ∧ well_ord(W, r) ⟶ (∃q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ W ⊆ C)) ∧
+              (inner_model(N) ∧ N(VV(?γ)) ⟶ N(F) ∧ (∀q∈VV(?γ). ∃C R. F ` q = ⟨C, R⟩ ∧ N(C) ∧ N(R))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_6_1_ranks  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i))))⟧
+  ⟹ ?N(ω⇩1 → ?θ)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i)))); unbounded_in(ω⇩1, ?A)⟧
+  ⟹ ?N(λf∈ω⇩1 → ?θ. rank_on(ω⇩1, ?θ, ?A, f))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Proposition_6_2  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ))⟧ ⟹ ∀τ A. Ord(τ) ∧ ?N(A) ∧ (∀i∈τ. A ` i ≠ 0 ∧ A ` i ⊆ VV(?γ)) ⟶ (∃g. ?N(g) ∧ (∀i∈τ. g ` i ∈ A ` i))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); SVC_in(?N, VV(?γ))⟧ ⟹ WOC_in(?N)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_least_inner_model  (4)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  inner_model(?M) ⟹ inner_model(Adjoin(?M, ?X))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); ?M(?x)⟧ ⟹ Adjoin(?M, ?X, ?x)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  inner_model(?M) ⟹ Adjoin(?M, ?X, ?X)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); inner_model(?N); ⋀x. ?M(x) ⟹ ?N(x); ?N(?X); Adjoin(?M, ?X, ?x)⟧ ⟹ ?N(?x)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_C  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; inner_model(?M); AC_in(?M); ω⇩1 ≤ ?γ⟧ ⟹ WOC_in(Adjoin(?M, VV(?γ)))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; inner_model(?M); AC_in(?M); ω⇩1 ≤ ?γ⟧ ⟹ SVC_in(Adjoin(?M, VV(?γ)), VV(?γ))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_HOD_is_an_inner_model  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  inner_model(HOD([]))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  AC_in(HOD([]))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_C_for_HOD  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  WOC ⟹ ∃γ. ω⇩1 ≤ γ ∧ ?a ∈ VV(γ)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; ω⇩1 ≤ ?γ; ?a ∈ VV(?γ)⟧
+  ⟹ Adjoin(HOD([]), VV(?γ), ?a) ∧ (∀f∈ω → ω. Adjoin(HOD([]), VV(?γ), f)) ∧ WOC_in(Adjoin(HOD([]), VV(?γ))) ∧ SVC_in(Adjoin(HOD([]), VV(?γ)), VV(?γ))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_C_symmetric  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); Ord(?η); 0 < ?η⟧
+  ⟹ ∃P leq top Gr Fl.
+        symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+        (∃R Rleq Rtop.
+            ?V(R) ∧
+            ?V(Rleq) ∧
+            forcing_notion(R, Rleq, Rtop) ∧
+            (∀K. generic_over(?V, R, Rleq, K) ⟶
+                 (∃I. Extension(?V, R, K, I) ∧
+                      generic_over(HOD_in(?V), P, leq, I) ∧
+                      (∀x. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, x) ⟷ Adjoin(HOD_in(?V), Seg(?V, ?η), x)))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Proposition_6_3  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; SVC(?T)⟧ ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_HOD_in_V  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  inner_model(?V) ⟹ inner_model(HOD_in(?V))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); HOD_in(?V, ?x)⟧ ⟹ ?V(?x)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_generic_extension  (4)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); ?M(?P); ?M(?leq); forcing_notion(?P, ?leq, ?top); generic_over(?M, ?P, ?leq, ?G)⟧ ⟹ inner_model(Extension(?M, ?P, ?G))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); ?M(?P); ?M(?leq); forcing_notion(?P, ?leq, ?top); generic_over(?M, ?P, ?leq, ?G); ?M(?x)⟧ ⟹ Extension(?M, ?P, ?G, ?x)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); ?M(?P); ?M(?leq); forcing_notion(?P, ?leq, ?top); generic_over(?M, ?P, ?leq, ?G)⟧ ⟹ Extension(?M, ?P, ?G, ?G)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); ?M(?P); ?M(?leq); forcing_notion(?P, ?leq, ?top); generic_over(?M, ?P, ?leq, ?G); inner_model(?N); ⋀x. ?M(x) ⟹ ?N(x); ?N(?G);
+   Extension(?M, ?P, ?G, ?x)⟧
+  ⟹ ?N(?x)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_symmetric_model  (2)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); symmetric_system_in(?M, ?P, ?leq, ?top, ?Gr, ?Fl); generic_over(?M, ?P, ?leq, ?G)⟧
+  ⟹ inner_model(Symmetric_extension(?M, ?P, ?Gr, ?Fl, ?G))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?M); symmetric_system_in(?M, ?P, ?leq, ?top, ?Gr, ?Fl); generic_over(?M, ?P, ?leq, ?G); ?M(?x)⟧
+  ⟹ Symmetric_extension(?M, ?P, ?Gr, ?Fl, ?G, ?x)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Lemma_7_1  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦?X ≠ 0; hereditarily_supported(?X, ?ρ); ?s ∈ Fin(ω); supports(?X, ?s, ?ρ); ?p ∈ Fn(?X); ?s ⊆ domain(?p)⟧
+  ⟹ ∃z∈Vset(succ(name_rank(?ρ))). ?p ∈ forces_equal(Fn(?X), Fn_order(?X), ⟨?ρ, check(0, z)⟩)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_D  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); Ord(?η); 0 < ?η⟧
+  ⟹ ∃C leq bot top Gr Fl τ Q Qleq.
+        HOD_in(?V, C) ∧
+        HOD_in(?V, leq) ∧
+        Boolean_algebra(C, leq, bot, top) ∧
+        complete_in(HOD_in(?V), C, leq) ∧
+        countably_generated_in(HOD_in(?V), C, leq, bot, top) ∧
+        Q = C - {bot} ∧
+        Qleq = leq ∩ Q × Q ∧
+        symmetric_system_in(HOD_in(?V), Q, Qleq, top, Gr, Fl) ∧
+        countable_in(HOD_in(?V), Gr) ∧
+        HOD_in(?V, τ) ∧
+        HS_name(Q, Gr, Fl, τ) ∧
+        (∀a∈Gr. act(a, τ) = τ) ∧
+        (∀X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ⟶
+             (∃ι. Adjoin(HOD_in(?V), X, ι) ∧
+                  P_name(Fn(X), ι) ∧
+                  (∀G. generic_over(Adjoin(HOD_in(?V), X), Fn(X), Fn_order(X), G) ⟶ witnesses(HOD_in(?V), Q, Qleq, Gr, Fl, τ, X, G, val(G, ι))))) ∧
+        (∃ι. ?V(ι) ∧
+             P_name(Fn(Seg(?V, ?η)), ι) ∧
+             (∀K. generic_over(?V, Fn(Seg(?V, ?η)), Fn_order(Seg(?V, ?η)), K) ⟶
+                  function(val(K, ι)) ∧
+                  (∀X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ⟶
+                       X ∈ domain(val(K, ι)) ∧
+                       (∃G. generic_over(Adjoin(HOD_in(?V), X), Fn(X), Fn_order(X), G) ∧
+                            witnesses(HOD_in(?V), Q, Qleq, Gr, Fl, τ, X, G, val(K, ι) ` X))))) ∧
+        (∀a. ?V(a) ∧ a ∈ Vset(?η) ⟶ (∃X. ?V(X) ∧ X ≠ 0 ∧ Transset(X) ∧ X ⊆ Vset(?η) ∧ (∀x. Adjoin(HOD_in(?V), a, x) ⟷ Adjoin(HOD_in(?V), X, x))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  Statement_Theorem_D_for_elements  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦inner_model(?V); Ord(?η); 0 < ?η⟧
+  ⟹ ∃P leq top Gr Fl.
+        symmetric_system_in(HOD_in(?V), P, leq, top, Gr, Fl) ∧
+        (∀K a. generic_over(?V, Fn(Seg(?V, ?η)), Fn_order(Seg(?V, ?η)), K) ∧ ?V(a) ∧ a ∈ Vset(?η) ⟶
+               (∃I. Extension(?V, Fn(Seg(?V, ?η)), K, I) ∧
+                    generic_over(HOD_in(?V), P, leq, I) ∧ (∀x. Symmetric_extension(HOD_in(?V), P, Gr, Fl, I, x) ⟷ Adjoin(HOD_in(?V), a, x))))
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  headline_expanded  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ∀η A. Ord(η) ∧ function(A) ∧ domain(A) = η ∧ (∀i∈η. A ` i ≠ 0) ⟶ (∃g. g ∈ (∏i∈η. A ` i)) ⟹
+  ∃c∈{x ∈ Pow(ω) . ¬ Finite(x)} → 2. ∀H∈{x ∈ Pow(ω) . ¬ Finite(x)}. ∀i∈2. ∃a∈{x ∈ Pow(H) . ¬ Finite(x)}. c ` a = i
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+WOC-CHECK  abstract_uniformity  (1)
+
+Output (line 88 of "WOC_Stage4/WOC_Supplements/WOC_Check.thy"):
+  ⟦WOC; Ord(?Λ)⟧
+  ⟹ ∃c∈infinite_subsets(?Λ) → ω.
+        (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+        (∀a∈infinite_subsets(?Λ). ∀b∈infinite_subsets(?Λ). first_members(a) = first_members(b) ⟶ c ` a = c ` b) ∧
+        (∀α H. ω ≤ α ∧ H ⊆ ?Λ ∧ α ≤ order_type(H) ⟶ (∀m∈ω. ∃x∈[H]⇧α. c ` x = m))
+
+Theory "WOC_Supplements.WOC_Supplement_Check" (in WOC_Supplements):
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  all 7 supplementary theories in scope (7)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  ZF in ancestry, no ZF.AC or ZFC
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Unexplained axiom names: []
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  all 520 axiom-table additions over the ZF theory are registered constant definitions
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  proof skipping disabled
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  oracle recording enabled
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  no transitive oracles for 112 supplementary static fact entries
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  no residual hypotheses, flex-flex pairs or extra sort hypotheses for 49 propositions under 22 names
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  no transitive oracle for any listed proposition
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  full proof recording enabled
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  every nondefinition axiom for all selected supplementary results belongs to the base ZF theory
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Nondefinition axioms for all selected supplementary results  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  PASS  every nondefinition axiom for all supplementary static facts belongs to the base ZF theory
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Nondefinition axioms for all supplementary static facts  IFOL.mp, IFOL.exE, IFOL.exI, IFOL.allI, IFOL.impI, IFOL.refl, IFOL.spec, IFOL.conjI, IFOL.disjE, IFOL.subst, IFOL.FalseE, IFOL.disjI1, IFOL.disjI2, FOL.classical, IFOL.conjunct1, IFOL.conjunct2, Pure.reflexive, Pure.symmetric, Pure.equal_elim, Pure.equal_intr, Pure.transitive, ZF_Base.Pow_iff, Pure.combination, ZF_Base.infinity, ZF_Base.Union_iff, ZF_Base.extension, IFOL.eq_reflection, Pure.abstract_rule, ZF_Base.foundation, IFOL.iff_reflection, ZF_Base.replacement
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  headline_expanded  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ∀η A. Ord(η) ∧ function(A) ∧ domain(A) = η ∧ (∀i∈η. A ` i ≠ 0) ⟶ (∃g. g ∈ (∏i∈η. A ` i)) ⟹
+  ∃c∈{x ∈ Pow(ω) . ¬ Finite(x)} → 2. ∀H∈{x ∈ Pow(ω) . ¬ Finite(x)}. ∀i∈2. ∃a∈{x ∈ Pow(H) . ¬ Finite(x)}. c ` a = i
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  abstract_uniformity  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦WOC; Ord(?Λ)⟧
+  ⟹ ∃c∈infinite_subsets(?Λ) → ω.
+        (∀a∈infinite_subsets(?Λ). ∀n∈ω. ∀s∈n → ω. ∀k∈ω. ∃j∈ω. k ≤ j ∧ (∀i∈n. c ` (S^(j #+ i) (a)) = s ` i)) ∧
+        (∀a∈infinite_subsets(?Λ). ∀b∈infinite_subsets(?Λ). first_members(a) = first_members(b) ⟶ c ` a = c ` b) ∧
+        (∀α H. ω ≤ α ∧ H ⊆ ?Λ ∧ α ≤ order_type(H) ⟶ (∀m∈ω. ∃x∈[H]⇧α. c ` x = m))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  rank_setup.rank_bound_invariance  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦rank_setup(?κ, ?θ); ?θ ≤ ?δ; unbounded_in(?κ, ?A); ?f ∈ ?κ → ?θ⟧ ⟹ rank_on(?κ, ?θ, ?A, ?f) = rank_on(?κ, ?δ, ?A, ?f)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  rank_setup.full_rank_sets_invariance  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦rank_setup(?κ, ?θ); ?θ ≤ ?δ; ?f ∈ ?κ → ?θ⟧ ⟹ full_rank_sets(?κ, ?θ, ?f) = full_rank_sets(?κ, ?δ, ?f)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  cover_construction.paper_rank_comparison  (5)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+   ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+  ⟹ ?θ ≤ cover_construction.height(?κ, ?u)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+   ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+  ⟹ cover_construction.pos(?κ, ?γ, ?u, ?z) ∈ ?κ → ?θ
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+   ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i)))); unbounded_in(?κ, ?A)⟧
+  ⟹ rank_on(?κ, ?θ, ?A, cover_construction.pos(?κ, ?γ, ?u, ?z)) =
+     rank_on(?κ, cover_construction.height(?κ, ?u), ?A, cover_construction.pos(?κ, ?γ, ?u, ?z))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+   ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+  ⟹ rank_on(?κ, ?θ, ?κ, cover_construction.pos(?κ, ?γ, ?u, ?z)) = cover_construction.rnk(?κ, ?γ, ?u, ?z)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦cover_construction(?κ, ?γ); cover_construction.code(?κ, ?u); ∀i∈?κ. cover_construction.proj(?γ, i, ?z) ∈ cover_construction.fld(?u, i);
+   ?θ = (⋃i∈?κ. succ(ordertype(cover_construction.fld(?u, i), cover_construction.rel(?u, i))))⟧
+  ⟹ full_rank_sets(?κ, ?θ, cover_construction.pos(?κ, ?γ, ?u, ?z)) = cover_construction.sets(?κ, ?γ, ?u, ?z)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  decoded_functions  (4)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  function(Cover(?γ))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  domain(Cover(?γ)) = VV(?γ)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  function(CoverX(?γ))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  domain(CoverX(?γ)) = VV(?γ)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  model_omega1  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ))⟧ ⟹ local_omega1(?N) = ω⇩1
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Lemma_6_1_decoded  (4)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))⟧ ⟹ decode_Z(?N, ?γ, ?q) = Cover(?γ) ` ?q
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))⟧ ⟹ decode_X(?N, ?γ, ?q) = CoverX(?γ) ` ?q
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))⟧ ⟹ ?N(decode_Z(?N, ?γ, ?q))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))⟧ ⟹ ?N(decode_X(?N, ?γ, ?q))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Lemma_6_1_ranks_decoded  (4)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i))))⟧
+  ⟹ local_omega1(?N) = ω⇩1
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i))))⟧
+  ⟹ inside_height(?N, local_omega1(?N), ?q) = ?θ
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i))))⟧
+  ⟹ inside_space(?N, local_omega1(?N), ?q) = ω⇩1 → ?θ
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?q ∈ VV(?γ); ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i));
+   ?θ = (⋃i∈ω⇩1. succ(ordertype(fst(?q ` i), snd(?q ` i)))); unbounded_in(ω⇩1, ?A)⟧
+  ⟹ local_ranks(?N, inside_space(?N, local_omega1(?N), ?q), inside_less(?N, local_omega1(?N), ?q, ?A)) = (λf∈ω⇩1 → ?θ. rank_on(ω⇩1, ?θ, ?A, f))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Lemma_6_1_Z  (7)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?q ∈ VV(?γ)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?N(?q)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?W ⊆ Cov(?γ, ?q)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧
+  ⟹ well_ord(Cov(?γ, ?q), Cov_order(?γ, ?q))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧
+  ⟹ decode_Z(?N, ?γ, ?q) = ⟨Cov(?γ, ?q), Cov_order(?γ, ?q)⟩
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧ ⟹ ?N(decode_Z(?N, ?γ, ?q))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ) × (ω → ω); well_ord(?W, ?s); ?q = code_Z(?γ, ?W, ?s)⟧
+  ⟹ ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Lemma_6_1_X  (7)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?q ∈ VV(?γ)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?N(?q)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?W ⊆ CovX(?γ, ?q)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ well_ord(CovX(?γ, ?q), CovX_order(?γ, ?q))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧
+  ⟹ decode_X(?N, ?γ, ?q) = ⟨CovX(?γ, ?q), CovX_order(?γ, ?q)⟩
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧ ⟹ ?N(decode_X(?N, ?γ, ?q))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦DC; ω⇩1 ≤ ?γ; inner_model(?N); ?N(VV(?γ)); ?W ⊆ VV(?γ); well_ord(?W, ?s); ?q = code_X(?γ, ?W, ?s)⟧
+  ⟹ ∀i∈succ(ω⇩1). well_ord(fst(?q ` i), snd(?q ` i))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  word_equivalence  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦Ord(?Λ); 3 ≤ ?k; ?k ≤ ω⟧
+  ⟹ (has_countdown(?Λ) ⟷ has_all_words(?Λ)) ∧ (has_countdown(?Λ) ⟷ has_proper_words(?Λ, ?k)) ∧ (has_countdown(?Λ) ⟷ has_binary_words(?Λ))
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  Proposition_6_3_OD  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦WOC; SVC(?T)⟧ ⟹ ∃F R. well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  SVC_WOC_omega  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦WOC; SVC(?T)⟧ ⟹ ¬ ω → (ω)⇧ω
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  lift_order  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  order_witness_in(?N, ?F, ?R) ⟹ well_ord(?F, ?R)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  order_witness_in_iff  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  inner_model(?N) ⟹ order_witness_in(?N, ?F, ?R) ⟷ ?N(?F) ∧ ?N(?R) ∧ well_ord(?F, ?R)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  baire_unbounded_in_iff  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  (⋀g. g ∈ ω → ω ⟹ ?N(g)) ⟹ baire_unbounded_in(?N, ?F) ⟷ ?N(?F) ∧ unbounded_family(?F)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  lift_unbounded_family  (2)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦⋀g. g ∈ ω → ω ⟹ ?N(g); order_witness_in(?N, ?F, ?R); baire_unbounded_in(?N, ?F)⟧ ⟹ well_ord(?F, ?R)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦⋀g. g ∈ ω → ω ⟹ ?N(g); order_witness_in(?N, ?F, ?R); baire_unbounded_in(?N, ?F)⟧ ⟹ unbounded_family(?F)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  third_route_conditional  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ⟦WOC;
+   ⟦inner_model(lift_N); lift_N(lift_X); WOC_in(lift_N); SVC_in(lift_N, lift_X)⟧
+   ⟹ ∃F R. order_witness_in(lift_N, F, R) ∧ baire_unbounded_in(lift_N, F)⟧
+  ⟹ ∃F R. lift_N(F) ∧ lift_N(R) ∧ well_ord(F, R) ∧ unbounded_family(F)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  value_from_wellordered  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  well_ord(?t, ?r) ⟹ ∃s. well_ord(val(?G, ?t), s)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  HOD_value_wellorderable  (1)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  HOD([], ?t) ⟹ ∃s. well_ord(val(?G, ?t), s)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+SUPPLEMENT-CHECK  ground_values_imply_choice  (2)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ∀x. ∃t G. HOD([], t) ∧ x = val(G, t) ⟹ ∀x. ∃r. well_ord(x, r)
+
+Output (line 9 of "WOC_Stage4/WOC_Supplements/WOC_Supplement_Check.thy"):
+  ∀x. ∃t G. HOD([], t) ∧ x = val(G, t) ⟹ ∀A. (∀x∈A. x ≠ 0) ⟶ (∃f∈A → ⋃A. ∀x∈A. f ` x ∈ x)
